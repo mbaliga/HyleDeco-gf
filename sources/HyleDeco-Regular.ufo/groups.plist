@@ -42,17 +42,25 @@
       <string>G</string>
       <string>Gbreve</string>
       <string>Gdotaccent</string>
+      <string>Gcommaaccent</string>
+    </array>
+    <key>public.kern1.K</key>
+    <array>
+      <string>K</string>
+      <string>Kcommaaccent</string>
     </array>
     <key>public.kern1.L</key>
     <array>
       <string>L</string>
       <string>Lacute</string>
+      <string>Lcommaaccent</string>
     </array>
     <key>public.kern1.N</key>
     <array>
       <string>N</string>
       <string>Ntilde</string>
       <string>Nacute</string>
+      <string>Ncommaaccent</string>
       <string>Ncaron</string>
     </array>
     <key>public.kern1.O</key>
@@ -76,11 +84,13 @@
       <string>S</string>
       <string>Sacute</string>
       <string>Scaron</string>
+      <string>Scommaaccent</string>
     </array>
     <key>public.kern1.T</key>
     <array>
       <string>T</string>
       <string>Tcaron</string>
+      <string>Tcommaaccent</string>
     </array>
     <key>public.kern1.U</key>
     <array>
@@ -153,11 +163,17 @@
       <string>gdotaccent</string>
       <string>gcommaaccent</string>
     </array>
+    <key>public.kern1.k</key>
+    <array>
+      <string>k</string>
+      <string>kcommaaccent</string>
+    </array>
     <key>public.kern1.n</key>
     <array>
       <string>n</string>
       <string>ntilde</string>
       <string>nacute</string>
+      <string>ncommaaccent</string>
       <string>ncaron</string>
     </array>
     <key>public.kern1.o</key>
@@ -181,6 +197,12 @@
       <string>s</string>
       <string>sacute</string>
       <string>scaron</string>
+      <string>scommaaccent</string>
+    </array>
+    <key>public.kern1.t</key>
+    <array>
+      <string>t</string>
+      <string>tcommaaccent</string>
     </array>
     <key>public.kern1.u</key>
     <array>
@@ -256,11 +278,18 @@
       <string>G</string>
       <string>Gbreve</string>
       <string>Gdotaccent</string>
+      <string>Gcommaaccent</string>
+    </array>
+    <key>public.kern2.K</key>
+    <array>
+      <string>K</string>
+      <string>Kcommaaccent</string>
     </array>
     <key>public.kern2.L</key>
     <array>
       <string>L</string>
       <string>Lacute</string>
+      <string>Lcommaaccent</string>
       <string>Lcaron</string>
     </array>
     <key>public.kern2.N</key>
@@ -268,6 +297,7 @@
       <string>N</string>
       <string>Ntilde</string>
       <string>Nacute</string>
+      <string>Ncommaaccent</string>
       <string>Ncaron</string>
     </array>
     <key>public.kern2.O</key>
@@ -291,11 +321,13 @@
       <string>S</string>
       <string>Sacute</string>
       <string>Scaron</string>
+      <string>Scommaaccent</string>
     </array>
     <key>public.kern2.T</key>
     <array>
       <string>T</string>
       <string>Tcaron</string>
+      <string>Tcommaaccent</string>
     </array>
     <key>public.kern2.U</key>
     <array>
@@ -373,11 +405,17 @@
       <string>gdotaccent</string>
       <string>gcommaaccent</string>
     </array>
+    <key>public.kern2.k</key>
+    <array>
+      <string>k</string>
+      <string>kcommaaccent</string>
+    </array>
     <key>public.kern2.n</key>
     <array>
       <string>n</string>
       <string>ntilde</string>
       <string>nacute</string>
+      <string>ncommaaccent</string>
       <string>ncaron</string>
     </array>
     <key>public.kern2.o</key>
@@ -401,11 +439,13 @@
       <string>s</string>
       <string>sacute</string>
       <string>scaron</string>
+      <string>scommaaccent</string>
     </array>
     <key>public.kern2.t</key>
     <array>
       <string>t</string>
       <string>tcaron</string>
+      <string>tcommaaccent</string>
     </array>
     <key>public.kern2.u</key>
     <array>

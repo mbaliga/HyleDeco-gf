@@ -27,6 +27,8 @@ The UFO in `sources/` is the working source.
 
 ## Changelog
 
+**Version 3.005.** A comma below for Romanian and Latvian, in place of the cedilla. Œ in one piece. Cleaner corner on ẞ.
+
 **Version 3.004.** Capitals given the same even room. The slant and bar of the 4 meet in one corner.
 
 **Version 3.003.** Figures given even room, and the feet of 3 and 5 set on the baseline.

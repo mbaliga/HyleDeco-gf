@@ -319,6 +319,8 @@
       <string>quotedblbase</string>
       <string>bullet</string>
       <string>ellipsis</string>
+      <string>uni2028</string>
+      <string>uni2029</string>
       <string>guilsinglleft</string>
       <string>guilsinglright</string>
       <string>Euro</string>
@@ -964,6 +966,10 @@
       <key>umacron</key>
       <string>base</string>
       <key>underscore</key>
+      <string>base</string>
+      <key>uni2028</key>
+      <string>base</string>
+      <key>uni2029</key>
       <string>base</string>
       <key>uogonek</key>
       <string>base</string>
