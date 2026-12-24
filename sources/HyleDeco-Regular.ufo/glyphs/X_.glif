@@ -1,22 +1,22 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="X" format="2">
-  <advance width="360"/>
+  <advance width="378"/>
   <unicode hex="0058"/>
-  <anchor x="180" y="700" name="top"/>
+  <anchor x="189" y="700" name="top"/>
   <outline>
     <contour>
-      <point x="62" y="0" type="line"/>
-      <point x="180" y="292" type="line"/>
-      <point x="298" y="0" type="line"/>
-      <point x="345" y="0" type="line"/>
-      <point x="203" y="350" type="line"/>
-      <point x="345" y="700" type="line"/>
-      <point x="298" y="700" type="line"/>
-      <point x="180" y="408" type="line"/>
-      <point x="62" y="700" type="line"/>
-      <point x="15" y="700" type="line"/>
-      <point x="156" y="350" type="line"/>
-      <point x="15" y="0" type="line"/>
+      <point x="71" y="0" type="line"/>
+      <point x="189" y="292" type="line"/>
+      <point x="307" y="0" type="line"/>
+      <point x="354" y="0" type="line"/>
+      <point x="212" y="350" type="line"/>
+      <point x="354" y="700" type="line"/>
+      <point x="307" y="700" type="line"/>
+      <point x="189" y="408" type="line"/>
+      <point x="71" y="700" type="line"/>
+      <point x="24" y="700" type="line"/>
+      <point x="165" y="350" type="line"/>
+      <point x="24" y="0" type="line"/>
     </contour>
   </outline>
 </glyph>
