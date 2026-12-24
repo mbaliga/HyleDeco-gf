@@ -1,0 +1,23 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem latn CAT;
+
+lookup dotless {
+  sub i by dotlessi;
+  sub j by dotlessj;
+} dotless;
+
+@TOPMARKS = [acutecomb gravecomb circumflexcomb caroncomb dieresiscomb dotaccentcomb macroncomb tildecomb brevecomb ringcomb hungarumlautcomb commaturnedabovecomb];
+@LOWMARKS = [ogonekcomb cedillacomb commaaccentcomb];
+lookup splitogonek {
+  sub iogonek by dotlessi ogonekcomb;
+} splitogonek;
+feature ccmp {
+  sub [i j]' lookup dotless @TOPMARKS;
+  sub [i j]' lookup dotless @LOWMARKS @TOPMARKS;
+  sub iogonek' lookup splitogonek @TOPMARKS;
+} ccmp;
+
+feature tnum {
+  sub [zero one two three four five six seven eight nine] by [zero.tf one.tf two.tf three.tf four.tf five.tf six.tf seven.tf eight.tf nine.tf];
+} tnum;

@@ -1,0 +1,8 @@
+venv/
+out/
+build.stamp
+__pycache__/
+*.pyc
+build.ninja
+.ninja_log
+instance_ufo/

@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="multiply" format="2">
-  <advance width="317"/>
+  <advance width="410"/>
   <unicode hex="00D7"/>
   <outline>
     <contour>
-      <point x="46" y="168" type="line"/>
-      <point x="158" y="280" type="line"/>
-      <point x="271" y="168" type="line"/>
-      <point x="302" y="199" type="line"/>
-      <point x="189" y="311" type="line"/>
-      <point x="302" y="424" type="line"/>
-      <point x="271" y="455" type="line"/>
-      <point x="158" y="342" type="line"/>
-      <point x="46" y="455" type="line"/>
-      <point x="15" y="424" type="line"/>
-      <point x="128" y="311" type="line"/>
-      <point x="15" y="199" type="line"/>
+      <point x="92" y="168" type="line"/>
+      <point x="204" y="280" type="line"/>
+      <point x="317" y="168" type="line"/>
+      <point x="348" y="199" type="line"/>
+      <point x="235" y="311" type="line"/>
+      <point x="348" y="424" type="line"/>
+      <point x="317" y="455" type="line"/>
+      <point x="204" y="342" type="line"/>
+      <point x="92" y="455" type="line"/>
+      <point x="61" y="424" type="line"/>
+      <point x="174" y="311" type="line"/>
+      <point x="61" y="199" type="line"/>
     </contour>
   </outline>
 </glyph>
