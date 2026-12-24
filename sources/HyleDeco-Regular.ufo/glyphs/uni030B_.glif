@@ -1,23 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni030B" format="2">
   <unicode hex="030B"/>
+  <anchor x="0" y="700" name="_top"/>
   <outline>
-    <component base="hungarumlaut" xOffset="-261" identifier="component0"/>
+    <contour>
+      <point x="-53" y="760" type="line"/>
+      <point x="19" y="831" type="line"/>
+      <point x="-29" y="831" type="line"/>
+      <point x="-101" y="760" type="line"/>
+    </contour>
+    <contour>
+      <point x="29" y="760" type="line"/>
+      <point x="101" y="831" type="line"/>
+      <point x="53" y="831" type="line"/>
+      <point x="-19" y="760" type="line"/>
+    </contour>
   </outline>
-  <lib>
-    <dict>
-      <key>public.objectLibs</key>
-      <dict>
-        <key>component0</key>
-        <dict>
-          <key>public.truetype.roundOffsetToGrid</key>
-          <true/>
-          <key>public.truetype.useMyMetrics</key>
-          <false/>
-        </dict>
-      </dict>
-      <key>public.truetype.overlap</key>
-      <false/>
-    </dict>
-  </lib>
 </glyph>

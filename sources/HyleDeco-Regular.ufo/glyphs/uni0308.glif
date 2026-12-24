@@ -1,23 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0308" format="2">
   <unicode hex="0308"/>
+  <anchor x="0" y="700" name="_top"/>
   <outline>
-    <component base="dieresis" xOffset="-206" identifier="component0"/>
+    <contour>
+      <point x="-18" y="760" type="line"/>
+      <point x="-24" y="794" type="line"/>
+      <point x="-58" y="794" type="line"/>
+      <point x="-64" y="760" type="line"/>
+    </contour>
+    <contour>
+      <point x="64" y="760" type="line"/>
+      <point x="58" y="794" type="line"/>
+      <point x="24" y="794" type="line"/>
+      <point x="18" y="760" type="line"/>
+    </contour>
   </outline>
-  <lib>
-    <dict>
-      <key>public.objectLibs</key>
-      <dict>
-        <key>component0</key>
-        <dict>
-          <key>public.truetype.roundOffsetToGrid</key>
-          <true/>
-          <key>public.truetype.useMyMetrics</key>
-          <false/>
-        </dict>
-      </dict>
-      <key>public.truetype.overlap</key>
-      <false/>
-    </dict>
-  </lib>
 </glyph>

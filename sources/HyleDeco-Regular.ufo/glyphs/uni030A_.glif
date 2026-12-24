@@ -1,23 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni030A" format="2">
   <unicode hex="030A"/>
+  <anchor x="0" y="700" name="_top"/>
   <outline>
-    <component base="ring" xOffset="-174" identifier="component0"/>
+    <contour>
+      <point x="0" y="883" type="qcurve" smooth="yes"/>
+      <point x="-25" y="883"/>
+      <point x="-61" y="847"/>
+      <point x="-61" y="821" type="qcurve" smooth="yes"/>
+      <point x="-61" y="796"/>
+      <point x="-25" y="760"/>
+      <point x="0" y="760" type="qcurve" smooth="yes"/>
+      <point x="26" y="760"/>
+      <point x="61" y="796"/>
+      <point x="61" y="821" type="qcurve" smooth="yes"/>
+      <point x="61" y="847"/>
+      <point x="26" y="883"/>
+    </contour>
+    <contour>
+      <point x="0" y="794" type="qcurve" smooth="yes"/>
+      <point x="-11" y="794"/>
+      <point x="-27" y="810"/>
+      <point x="-27" y="821" type="qcurve" smooth="yes"/>
+      <point x="-27" y="832"/>
+      <point x="-11" y="849"/>
+      <point x="0" y="849" type="qcurve" smooth="yes"/>
+      <point x="11" y="849"/>
+      <point x="27" y="832"/>
+      <point x="27" y="821" type="qcurve" smooth="yes"/>
+      <point x="27" y="810"/>
+      <point x="11" y="794"/>
+    </contour>
   </outline>
-  <lib>
-    <dict>
-      <key>public.objectLibs</key>
-      <dict>
-        <key>component0</key>
-        <dict>
-          <key>public.truetype.roundOffsetToGrid</key>
-          <true/>
-          <key>public.truetype.useMyMetrics</key>
-          <false/>
-        </dict>
-      </dict>
-      <key>public.truetype.overlap</key>
-      <false/>
-    </dict>
-  </lib>
 </glyph>

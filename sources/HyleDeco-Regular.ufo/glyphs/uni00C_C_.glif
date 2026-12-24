@@ -1,32 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni00CC" format="2">
-  <advance width="166"/>
+  <advance width="168"/>
   <unicode hex="00CC"/>
   <outline>
-    <component base="I" identifier="component0"/>
-    <component base="grave" xOffset="-2" yOffset="90" identifier="component1"/>
+    <component base="I"/>
+    <component base="uni0300" xOffset="83"/>
   </outline>
-  <lib>
-    <dict>
-      <key>public.objectLibs</key>
-      <dict>
-        <key>component0</key>
-        <dict>
-          <key>public.truetype.roundOffsetToGrid</key>
-          <true/>
-          <key>public.truetype.useMyMetrics</key>
-          <false/>
-        </dict>
-        <key>component1</key>
-        <dict>
-          <key>public.truetype.roundOffsetToGrid</key>
-          <true/>
-          <key>public.truetype.useMyMetrics</key>
-          <false/>
-        </dict>
-      </dict>
-      <key>public.truetype.overlap</key>
-      <false/>
-    </dict>
-  </lib>
 </glyph>
