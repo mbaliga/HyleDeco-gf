@@ -37,8 +37,8 @@
     </contour>
     <contour>
       <point x="174" y="-40" type="curve"/>
-      <point x="190" y="2" type="line"/>
-      <point x="147" y="2" type="line"/>
+      <point x="197" y="20" type="line"/>
+      <point x="154" y="20" type="line"/>
       <point x="115" y="-76" type="line"/>
       <point x="141" y="-76" type="line"/>
       <point x="156" y="-78" type="line"/>
