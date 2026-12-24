@@ -27,6 +27,8 @@ The UFO in `sources/` is the working source.
 
 ## Changelog
 
+**Version 3.003.** Figures given even room, and the feet of 3 and 5 set on the baseline.
+
 **Version 3.002.** Redrawn from clean outlines. New lowercase, accents, spacing and kerning. Regular only; the earlier slanted Italic is withdrawn.
 
 ## License

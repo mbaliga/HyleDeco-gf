@@ -41,13 +41,13 @@
       <key>dotlessj</key>
       <integer>-56</integer>
       <key>eight</key>
-      <integer>-38</integer>
+      <integer>-10</integer>
       <key>eth</key>
       <integer>-48</integer>
       <key>f</key>
       <integer>-49</integer>
       <key>four</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -69,11 +69,11 @@
       <key>m</key>
       <integer>-27</integer>
       <key>nine</key>
-      <integer>-43</integer>
+      <integer>-13</integer>
       <key>oe</key>
       <integer>-47</integer>
       <key>one</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>oslash</key>
       <integer>-45</integer>
       <key>p</key>
@@ -132,16 +132,20 @@
       <integer>-61</integer>
       <key>quotesingle</key>
       <integer>-61</integer>
+      <key>seven</key>
+      <integer>12</integer>
       <key>six</key>
-      <integer>-12</integer>
+      <integer>-9</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-52</integer>
       <key>x</key>
       <integer>19</integer>
-      <key>zero</key>
-      <integer>-41</integer>
     </dict>
     <key>Aogonek</key>
     <dict>
@@ -171,14 +175,6 @@
       <integer>-28</integer>
       <key>V</key>
       <integer>-46</integer>
-      <key>eight</key>
-      <integer>-25</integer>
-      <key>four</key>
-      <integer>-37</integer>
-      <key>nine</key>
-      <integer>-43</integer>
-      <key>one</key>
-      <integer>-38</integer>
       <key>public.kern2.C</key>
       <integer>-23</integer>
       <key>public.kern2.G</key>
@@ -191,10 +187,6 @@
       <integer>-28</integer>
       <key>public.kern2.W</key>
       <integer>-39</integer>
-      <key>six</key>
-      <integer>-14</integer>
-      <key>zero</key>
-      <integer>-30</integer>
     </dict>
     <key>B</key>
     <dict>
@@ -220,20 +212,20 @@
       <integer>-13</integer>
       <key>dotlessj</key>
       <integer>-47</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>ellipsis</key>
       <integer>-49</integer>
       <key>f</key>
       <integer>-20</integer>
+      <key>four</key>
+      <integer>10</integer>
       <key>hbar</key>
       <integer>-19</integer>
       <key>j</key>
       <integer>-45</integer>
       <key>lslash</key>
       <integer>15</integer>
-      <key>nine</key>
-      <integer>-38</integer>
-      <key>one</key>
-      <integer>-28</integer>
       <key>period</key>
       <integer>-49</integer>
       <key>public.kern2.A</key>
@@ -266,14 +258,14 @@
       <integer>-49</integer>
       <key>quotesingle</key>
       <integer>-70</integer>
-      <key>seven</key>
-      <integer>-31</integer>
+      <key>six</key>
+      <integer>12</integer>
       <key>three</key>
-      <integer>-46</integer>
-      <key>two</key>
-      <integer>-39</integer>
+      <integer>-8</integer>
       <key>v</key>
       <integer>-19</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>Ccedilla</key>
     <dict>
@@ -299,12 +291,6 @@
       <integer>-63</integer>
       <key>ellipsis</key>
       <integer>-63</integer>
-      <key>five</key>
-      <integer>-46</integer>
-      <key>nine</key>
-      <integer>-46</integer>
-      <key>one</key>
-      <integer>-41</integer>
       <key>period</key>
       <integer>-63</integer>
       <key>public.kern2.A</key>
@@ -323,12 +309,6 @@
       <integer>-63</integer>
       <key>quotesinglbase</key>
       <integer>-63</integer>
-      <key>seven</key>
-      <integer>-37</integer>
-      <key>three</key>
-      <integer>-46</integer>
-      <key>two</key>
-      <integer>-40</integer>
     </dict>
     <key>Dcroat</key>
     <dict>
@@ -350,12 +330,6 @@
       <integer>-42</integer>
       <key>ellipsis</key>
       <integer>-42</integer>
-      <key>five</key>
-      <integer>-23</integer>
-      <key>nine</key>
-      <integer>-39</integer>
-      <key>one</key>
-      <integer>-28</integer>
       <key>period</key>
       <integer>-42</integer>
       <key>public.kern2.A</key>
@@ -374,12 +348,6 @@
       <integer>-42</integer>
       <key>quotesinglbase</key>
       <integer>-42</integer>
-      <key>seven</key>
-      <integer>-29</integer>
-      <key>three</key>
-      <integer>-46</integer>
-      <key>two</key>
-      <integer>-36</integer>
     </dict>
     <key>Eogonek</key>
     <dict>
@@ -407,14 +375,6 @@
       <integer>-41</integer>
       <key>V</key>
       <integer>-44</integer>
-      <key>eight</key>
-      <integer>-38</integer>
-      <key>four</key>
-      <integer>-42</integer>
-      <key>nine</key>
-      <integer>-43</integer>
-      <key>one</key>
-      <integer>-42</integer>
       <key>public.kern2.C</key>
       <integer>-22</integer>
       <key>public.kern2.G</key>
@@ -426,10 +386,6 @@
       <key>public.kern2.U</key>
       <integer>-41</integer>
       <key>public.kern2.W</key>
-      <integer>-41</integer>
-      <key>six</key>
-      <integer>-12</integer>
-      <key>zero</key>
       <integer>-41</integer>
     </dict>
     <key>Eth</key>
@@ -452,22 +408,20 @@
       <integer>-42</integer>
       <key>dotlessj</key>
       <integer>-48</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>ellipsis</key>
       <integer>-42</integer>
       <key>f</key>
       <integer>-20</integer>
-      <key>five</key>
-      <integer>-23</integer>
+      <key>four</key>
+      <integer>15</integer>
       <key>hbar</key>
       <integer>-20</integer>
       <key>j</key>
       <integer>-45</integer>
       <key>lslash</key>
       <integer>13</integer>
-      <key>nine</key>
-      <integer>-39</integer>
-      <key>one</key>
-      <integer>-28</integer>
       <key>period</key>
       <integer>-42</integer>
       <key>public.kern2.A</key>
@@ -510,14 +464,25 @@
       <integer>-42</integer>
       <key>quotesingle</key>
       <integer>-65</integer>
-      <key>seven</key>
-      <integer>-29</integer>
+      <key>six</key>
+      <integer>12</integer>
       <key>three</key>
-      <integer>-46</integer>
-      <key>two</key>
-      <integer>-36</integer>
+      <integer>-9</integer>
       <key>v</key>
       <integer>-21</integer>
+      <key>zero</key>
+      <integer>12</integer>
+    </dict>
+    <key>Euro</key>
+    <dict>
+      <key>eight</key>
+      <integer>-59</integer>
+      <key>five</key>
+      <integer>-10</integer>
+      <key>four</key>
+      <integer>-56</integer>
+      <key>six</key>
+      <integer>-56</integer>
     </dict>
     <key>F</key>
     <dict>
@@ -562,7 +527,7 @@
       <key>dotlessj</key>
       <integer>-59</integer>
       <key>eight</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>ellipsis</key>
       <integer>-110</integer>
       <key>eth</key>
@@ -570,7 +535,7 @@
       <key>f</key>
       <integer>-56</integer>
       <key>four</key>
-      <integer>-43</integer>
+      <integer>-12</integer>
       <key>germandbls</key>
       <integer>-57</integer>
       <key>h</key>
@@ -592,11 +557,11 @@
       <key>m</key>
       <integer>-57</integer>
       <key>nine</key>
-      <integer>-27</integer>
+      <integer>-12</integer>
       <key>oe</key>
       <integer>-52</integer>
       <key>one</key>
-      <integer>-43</integer>
+      <integer>-11</integer>
       <key>oslash</key>
       <integer>-52</integer>
       <key>p</key>
@@ -659,18 +624,22 @@
       <integer>-110</integer>
       <key>quotesingle</key>
       <integer>-21</integer>
+      <key>seven</key>
+      <integer>13</integer>
       <key>six</key>
-      <integer>-43</integer>
+      <integer>-12</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
       <key>two</key>
-      <integer>-18</integer>
+      <integer>-11</integer>
       <key>v</key>
       <integer>-54</integer>
       <key>x</key>
       <integer>-52</integer>
       <key>zero</key>
-      <integer>-43</integer>
+      <integer>-8</integer>
     </dict>
     <key>Gcommaaccent</key>
     <dict>
@@ -680,10 +649,6 @@
       <integer>-46</integer>
       <key>V</key>
       <integer>-46</integer>
-      <key>nine</key>
-      <integer>-41</integer>
-      <key>one</key>
-      <integer>-29</integer>
       <key>public.kern2.T</key>
       <integer>-46</integer>
       <key>public.kern2.W</key>
@@ -699,18 +664,24 @@
       <integer>-21</integer>
       <key>dotlessj</key>
       <integer>-59</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>eth</key>
       <integer>-16</integer>
       <key>f</key>
       <integer>-19</integer>
       <key>five</key>
-      <integer>-12</integer>
+      <integer>12</integer>
       <key>hbar</key>
       <integer>-19</integer>
       <key>j</key>
       <integer>-57</integer>
       <key>lslash</key>
       <integer>-15</integer>
+      <key>nine</key>
+      <integer>10</integer>
+      <key>one</key>
+      <integer>12</integer>
       <key>public.kern2.a</key>
       <integer>-16</integer>
       <key>public.kern2.c</key>
@@ -729,8 +700,14 @@
       <integer>-13</integer>
       <key>q</key>
       <integer>-16</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-21</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>Hbar</key>
     <dict>
@@ -757,18 +734,24 @@
       <integer>-21</integer>
       <key>dotlessj</key>
       <integer>-59</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>eth</key>
       <integer>-16</integer>
       <key>f</key>
       <integer>-19</integer>
       <key>five</key>
-      <integer>-12</integer>
+      <integer>12</integer>
       <key>hbar</key>
       <integer>-19</integer>
       <key>j</key>
       <integer>-57</integer>
       <key>lslash</key>
       <integer>-15</integer>
+      <key>nine</key>
+      <integer>10</integer>
+      <key>one</key>
+      <integer>12</integer>
       <key>public.kern2.a</key>
       <integer>-16</integer>
       <key>public.kern2.c</key>
@@ -787,15 +770,19 @@
       <integer>-13</integer>
       <key>q</key>
       <integer>-16</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-21</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>Iogonek</key>
     <dict>
       <key>V</key>
       <integer>-10</integer>
-      <key>five</key>
-      <integer>-12</integer>
     </dict>
     <key>J</key>
     <dict>
@@ -811,18 +798,26 @@
       <integer>-21</integer>
       <key>dotlessj</key>
       <integer>-56</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>ellipsis</key>
       <integer>-24</integer>
       <key>eth</key>
       <integer>-16</integer>
       <key>f</key>
       <integer>-20</integer>
+      <key>five</key>
+      <integer>12</integer>
       <key>hbar</key>
       <integer>-21</integer>
       <key>j</key>
       <integer>-53</integer>
       <key>lslash</key>
       <integer>-13</integer>
+      <key>nine</key>
+      <integer>12</integer>
+      <key>one</key>
+      <integer>12</integer>
       <key>period</key>
       <integer>-24</integer>
       <key>public.kern2.A</key>
@@ -849,8 +844,14 @@
       <integer>-24</integer>
       <key>quotesinglbase</key>
       <integer>-24</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>three</key>
+      <integer>-9</integer>
       <key>v</key>
       <integer>-13</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>K</key>
     <dict>
@@ -891,13 +892,13 @@
       <key>dotlessj</key>
       <integer>-56</integer>
       <key>eight</key>
-      <integer>-38</integer>
+      <integer>-12</integer>
       <key>eth</key>
       <integer>-51</integer>
       <key>f</key>
       <integer>-49</integer>
       <key>four</key>
-      <integer>-46</integer>
+      <integer>-14</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -919,11 +920,11 @@
       <key>m</key>
       <integer>-27</integer>
       <key>nine</key>
-      <integer>-38</integer>
+      <integer>-11</integer>
       <key>oe</key>
       <integer>-50</integer>
       <key>one</key>
-      <integer>-41</integer>
+      <integer>-10</integer>
       <key>oslash</key>
       <integer>-48</integer>
       <key>p</key>
@@ -982,16 +983,20 @@
       <integer>-36</integer>
       <key>quotesingle</key>
       <integer>-36</integer>
+      <key>seven</key>
+      <integer>12</integer>
       <key>six</key>
-      <integer>-12</integer>
+      <integer>-11</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-52</integer>
       <key>x</key>
       <integer>19</integer>
-      <key>zero</key>
-      <integer>-42</integer>
     </dict>
     <key>Kcommaaccent</key>
     <dict>
@@ -1019,14 +1024,6 @@
       <integer>-44</integer>
       <key>V</key>
       <integer>-17</integer>
-      <key>eight</key>
-      <integer>-38</integer>
-      <key>four</key>
-      <integer>-46</integer>
-      <key>nine</key>
-      <integer>-38</integer>
-      <key>one</key>
-      <integer>-41</integer>
       <key>public.kern2.C</key>
       <integer>-22</integer>
       <key>public.kern2.G</key>
@@ -1039,10 +1036,6 @@
       <integer>-44</integer>
       <key>public.kern2.W</key>
       <integer>-14</integer>
-      <key>six</key>
-      <integer>-12</integer>
-      <key>zero</key>
-      <integer>-42</integer>
     </dict>
     <key>Lcommaaccent</key>
     <dict>
@@ -1070,14 +1063,6 @@
       <integer>-44</integer>
       <key>V</key>
       <integer>-46</integer>
-      <key>eight</key>
-      <integer>-38</integer>
-      <key>four</key>
-      <integer>-46</integer>
-      <key>nine</key>
-      <integer>-43</integer>
-      <key>one</key>
-      <integer>-42</integer>
       <key>public.kern2.C</key>
       <integer>-22</integer>
       <key>public.kern2.G</key>
@@ -1090,10 +1075,6 @@
       <integer>-44</integer>
       <key>public.kern2.W</key>
       <integer>-43</integer>
-      <key>six</key>
-      <integer>-12</integer>
-      <key>zero</key>
-      <integer>-42</integer>
     </dict>
     <key>Lslash</key>
     <dict>
@@ -1134,13 +1115,13 @@
       <key>dotlessj</key>
       <integer>-56</integer>
       <key>eight</key>
-      <integer>-38</integer>
+      <integer>-13</integer>
       <key>eth</key>
       <integer>-51</integer>
       <key>f</key>
       <integer>-49</integer>
       <key>four</key>
-      <integer>-46</integer>
+      <integer>-14</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -1162,11 +1143,11 @@
       <key>m</key>
       <integer>-27</integer>
       <key>nine</key>
-      <integer>-43</integer>
+      <integer>-13</integer>
       <key>oe</key>
       <integer>-51</integer>
       <key>one</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>oslash</key>
       <integer>-48</integer>
       <key>p</key>
@@ -1225,16 +1206,22 @@
       <integer>-72</integer>
       <key>quotesingle</key>
       <integer>-72</integer>
+      <key>seven</key>
+      <integer>12</integer>
       <key>six</key>
       <integer>-12</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-52</integer>
       <key>x</key>
       <integer>19</integer>
       <key>zero</key>
-      <integer>-42</integer>
+      <integer>-10</integer>
     </dict>
     <key>M</key>
     <dict>
@@ -1246,18 +1233,24 @@
       <integer>-21</integer>
       <key>dotlessj</key>
       <integer>-59</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>eth</key>
       <integer>-16</integer>
       <key>f</key>
       <integer>-19</integer>
       <key>five</key>
-      <integer>-12</integer>
+      <integer>12</integer>
       <key>hbar</key>
       <integer>-19</integer>
       <key>j</key>
       <integer>-57</integer>
       <key>lslash</key>
       <integer>-15</integer>
+      <key>nine</key>
+      <integer>10</integer>
+      <key>one</key>
+      <integer>12</integer>
       <key>public.kern2.a</key>
       <integer>-16</integer>
       <key>public.kern2.c</key>
@@ -1276,15 +1269,19 @@
       <integer>-13</integer>
       <key>q</key>
       <integer>-16</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-21</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>Ncommaaccent</key>
     <dict>
       <key>V</key>
       <integer>-10</integer>
-      <key>five</key>
-      <integer>-12</integer>
     </dict>
     <key>OE</key>
     <dict>
@@ -1325,13 +1322,13 @@
       <key>dotlessj</key>
       <integer>-56</integer>
       <key>eight</key>
-      <integer>-38</integer>
+      <integer>-10</integer>
       <key>eth</key>
       <integer>-48</integer>
       <key>f</key>
       <integer>-49</integer>
       <key>four</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -1353,11 +1350,11 @@
       <key>m</key>
       <integer>-27</integer>
       <key>nine</key>
-      <integer>-43</integer>
+      <integer>-13</integer>
       <key>oe</key>
       <integer>-47</integer>
       <key>one</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>oslash</key>
       <integer>-45</integer>
       <key>p</key>
@@ -1416,16 +1413,20 @@
       <integer>-61</integer>
       <key>quotesingle</key>
       <integer>-61</integer>
+      <key>seven</key>
+      <integer>12</integer>
       <key>six</key>
-      <integer>-12</integer>
+      <integer>-9</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-52</integer>
       <key>x</key>
       <integer>19</integer>
-      <key>zero</key>
-      <integer>-41</integer>
     </dict>
     <key>Oslash</key>
     <dict>
@@ -1447,18 +1448,26 @@
       <integer>-18</integer>
       <key>dotlessj</key>
       <integer>-54</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>ellipsis</key>
       <integer>-16</integer>
       <key>eth</key>
       <integer>-12</integer>
       <key>f</key>
       <integer>-15</integer>
+      <key>five</key>
+      <integer>12</integer>
       <key>hbar</key>
       <integer>-17</integer>
       <key>j</key>
       <integer>-50</integer>
       <key>lslash</key>
       <integer>-9</integer>
+      <key>nine</key>
+      <integer>12</integer>
+      <key>one</key>
+      <integer>12</integer>
       <key>period</key>
       <integer>-16</integer>
       <key>public.kern2.A</key>
@@ -1491,12 +1500,14 @@
       <integer>-16</integer>
       <key>quotesinglbase</key>
       <integer>-16</integer>
-      <key>seven</key>
-      <integer>-29</integer>
+      <key>six</key>
+      <integer>12</integer>
       <key>three</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>v</key>
       <integer>-8</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>P</key>
     <dict>
@@ -1532,16 +1543,16 @@
       <integer>-33</integer>
       <key>dotlessj</key>
       <integer>-56</integer>
-      <key>eight</key>
-      <integer>-18</integer>
       <key>ellipsis</key>
       <integer>-110</integer>
       <key>eth</key>
       <integer>-54</integer>
       <key>f</key>
       <integer>13</integer>
+      <key>five</key>
+      <integer>12</integer>
       <key>four</key>
-      <integer>-41</integer>
+      <integer>-9</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -1562,8 +1573,12 @@
       <integer>-45</integer>
       <key>m</key>
       <integer>-33</integer>
+      <key>nine</key>
+      <integer>12</integer>
       <key>oe</key>
       <integer>-47</integer>
+      <key>one</key>
+      <integer>24</integer>
       <key>oslash</key>
       <integer>-47</integer>
       <key>p</key>
@@ -1618,18 +1633,18 @@
       <integer>-110</integer>
       <key>quotesinglbase</key>
       <integer>-110</integer>
-      <key>seven</key>
-      <integer>-24</integer>
       <key>six</key>
-      <integer>-40</integer>
+      <integer>-9</integer>
       <key>thorn</key>
       <integer>-27</integer>
-      <key>three</key>
-      <integer>-24</integer>
+      <key>two</key>
+      <integer>11</integer>
       <key>v</key>
       <integer>20</integer>
       <key>x</key>
       <integer>13</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>Q</key>
     <dict>
@@ -1649,16 +1664,24 @@
       <integer>-19</integer>
       <key>dotlessj</key>
       <integer>-56</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>eth</key>
       <integer>-13</integer>
       <key>f</key>
       <integer>-16</integer>
+      <key>five</key>
+      <integer>12</integer>
       <key>hbar</key>
       <integer>-16</integer>
       <key>j</key>
       <integer>-52</integer>
       <key>lslash</key>
       <integer>-11</integer>
+      <key>nine</key>
+      <integer>10</integer>
+      <key>one</key>
+      <integer>12</integer>
       <key>public.kern2.A</key>
       <integer>-10</integer>
       <key>public.kern2.T</key>
@@ -1683,10 +1706,14 @@
       <integer>-11</integer>
       <key>q</key>
       <integer>-13</integer>
-      <key>seven</key>
-      <integer>-11</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>three</key>
+      <integer>-10</integer>
       <key>v</key>
       <integer>-12</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>Scedilla</key>
     <dict>
@@ -1706,12 +1733,6 @@
       <integer>-46</integer>
       <key>X</key>
       <integer>-17</integer>
-      <key>five</key>
-      <integer>-38</integer>
-      <key>nine</key>
-      <integer>-43</integer>
-      <key>one</key>
-      <integer>-26</integer>
       <key>public.kern2.A</key>
       <integer>-17</integer>
       <key>public.kern2.S</key>
@@ -1722,12 +1743,6 @@
       <integer>-21</integer>
       <key>public.kern2.Y</key>
       <integer>-17</integer>
-      <key>seven</key>
-      <integer>-18</integer>
-      <key>three</key>
-      <integer>-44</integer>
-      <key>two</key>
-      <integer>-20</integer>
     </dict>
     <key>Scommaaccent</key>
     <dict>
@@ -1747,12 +1762,6 @@
       <integer>-46</integer>
       <key>X</key>
       <integer>-17</integer>
-      <key>five</key>
-      <integer>-38</integer>
-      <key>nine</key>
-      <integer>-43</integer>
-      <key>one</key>
-      <integer>-26</integer>
       <key>public.kern2.A</key>
       <integer>-17</integer>
       <key>public.kern2.S</key>
@@ -1763,12 +1772,6 @@
       <integer>-21</integer>
       <key>public.kern2.Y</key>
       <integer>-17</integer>
-      <key>seven</key>
-      <integer>-18</integer>
-      <key>three</key>
-      <integer>-44</integer>
-      <key>two</key>
-      <integer>-20</integer>
     </dict>
     <key>Tcommaaccent</key>
     <dict>
@@ -1802,16 +1805,8 @@
       <integer>-41</integer>
       <key>comma</key>
       <integer>-66</integer>
-      <key>eight</key>
-      <integer>-41</integer>
       <key>ellipsis</key>
       <integer>-66</integer>
-      <key>four</key>
-      <integer>-44</integer>
-      <key>nine</key>
-      <integer>-27</integer>
-      <key>one</key>
-      <integer>-42</integer>
       <key>period</key>
       <integer>-66</integer>
       <key>public.kern2.A</key>
@@ -1830,12 +1825,6 @@
       <integer>-66</integer>
       <key>quotesinglbase</key>
       <integer>-66</integer>
-      <key>six</key>
-      <integer>-42</integer>
-      <key>two</key>
-      <integer>-18</integer>
-      <key>zero</key>
-      <integer>-44</integer>
     </dict>
     <key>Thorn</key>
     <dict>
@@ -1871,8 +1860,6 @@
       <integer>-110</integer>
       <key>eth</key>
       <integer>-30</integer>
-      <key>four</key>
-      <integer>-23</integer>
       <key>germandbls</key>
       <integer>-18</integer>
       <key>h</key>
@@ -1895,8 +1882,6 @@
       <integer>-18</integer>
       <key>oe</key>
       <integer>-19</integer>
-      <key>one</key>
-      <integer>-15</integer>
       <key>oslash</key>
       <integer>-19</integer>
       <key>p</key>
@@ -1948,26 +1933,24 @@
       <key>quotesingle</key>
       <integer>-53</integer>
       <key>seven</key>
-      <integer>-43</integer>
-      <key>six</key>
-      <integer>-17</integer>
+      <integer>-10</integer>
       <key>thorn</key>
       <integer>-18</integer>
       <key>three</key>
-      <integer>-45</integer>
+      <integer>-10</integer>
       <key>two</key>
-      <integer>-45</integer>
+      <integer>-9</integer>
       <key>v</key>
       <integer>-9</integer>
       <key>x</key>
       <integer>-16</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>Uogonek</key>
     <dict>
       <key>V</key>
       <integer>-10</integer>
-      <key>five</key>
-      <integer>-12</integer>
     </dict>
     <key>V</key>
     <dict>
@@ -2036,15 +2019,17 @@
       <key>dotlessj</key>
       <integer>-59</integer>
       <key>eight</key>
-      <integer>-37</integer>
+      <integer>-8</integer>
       <key>ellipsis</key>
       <integer>-110</integer>
       <key>eth</key>
       <integer>-55</integer>
       <key>f</key>
       <integer>-53</integer>
+      <key>five</key>
+      <integer>10</integer>
       <key>four</key>
-      <integer>-46</integer>
+      <integer>-13</integer>
       <key>germandbls</key>
       <integer>-54</integer>
       <key>h</key>
@@ -2065,12 +2050,8 @@
       <integer>-54</integer>
       <key>m</key>
       <integer>-54</integer>
-      <key>nine</key>
-      <integer>-14</integer>
       <key>oe</key>
       <integer>-55</integer>
-      <key>one</key>
-      <integer>-32</integer>
       <key>oslash</key>
       <integer>-55</integer>
       <key>p</key>
@@ -2133,16 +2114,18 @@
       <integer>-110</integer>
       <key>quotesinglbase</key>
       <integer>-110</integer>
+      <key>seven</key>
+      <integer>13</integer>
       <key>six</key>
-      <integer>-46</integer>
+      <integer>-13</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
       <key>v</key>
       <integer>-49</integer>
       <key>x</key>
       <integer>-47</integer>
-      <key>zero</key>
-      <integer>-30</integer>
     </dict>
     <key>X</key>
     <dict>
@@ -2181,13 +2164,13 @@
       <key>dotlessj</key>
       <integer>-55</integer>
       <key>eight</key>
-      <integer>-17</integer>
+      <integer>10</integer>
       <key>eth</key>
       <integer>-30</integer>
       <key>f</key>
       <integer>-37</integer>
-      <key>four</key>
-      <integer>-37</integer>
+      <key>five</key>
+      <integer>12</integer>
       <key>germandbls</key>
       <integer>-24</integer>
       <key>h</key>
@@ -2208,12 +2191,8 @@
       <integer>-37</integer>
       <key>m</key>
       <integer>-24</integer>
-      <key>nine</key>
-      <integer>-14</integer>
       <key>oe</key>
       <integer>-30</integer>
-      <key>one</key>
-      <integer>-25</integer>
       <key>oslash</key>
       <integer>-28</integer>
       <key>p</key>
@@ -2258,16 +2237,20 @@
       <integer>19</integer>
       <key>q</key>
       <integer>-26</integer>
-      <key>six</key>
-      <integer>-14</integer>
+      <key>seven</key>
+      <integer>13</integer>
       <key>thorn</key>
       <integer>-24</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>12</integer>
       <key>v</key>
       <integer>-46</integer>
       <key>x</key>
       <integer>19</integer>
       <key>zero</key>
-      <integer>-15</integer>
+      <integer>12</integer>
     </dict>
     <key>ae</key>
     <dict>
@@ -2509,6 +2492,40 @@
       <key>x</key>
       <integer>-17</integer>
     </dict>
+    <key>colon</key>
+    <dict>
+      <key>five</key>
+      <integer>-10</integer>
+      <key>nine</key>
+      <integer>-10</integer>
+      <key>one</key>
+      <integer>-10</integer>
+      <key>six</key>
+      <integer>-10</integer>
+      <key>three</key>
+      <integer>-8</integer>
+      <key>zero</key>
+      <integer>-10</integer>
+    </dict>
+    <key>comma</key>
+    <dict>
+      <key>eight</key>
+      <integer>-10</integer>
+      <key>five</key>
+      <integer>-10</integer>
+      <key>four</key>
+      <integer>-30</integer>
+      <key>nine</key>
+      <integer>-10</integer>
+      <key>one</key>
+      <integer>-10</integer>
+      <key>six</key>
+      <integer>-10</integer>
+      <key>three</key>
+      <integer>-8</integer>
+      <key>zero</key>
+      <integer>-10</integer>
+    </dict>
     <key>d</key>
     <dict>
       <key>AE</key>
@@ -2715,6 +2732,25 @@
       <key>x</key>
       <integer>-19</integer>
     </dict>
+    <key>dollar</key>
+    <dict>
+      <key>five</key>
+      <integer>-60</integer>
+      <key>nine</key>
+      <integer>-60</integer>
+      <key>one</key>
+      <integer>-55</integer>
+      <key>seven</key>
+      <integer>-60</integer>
+      <key>six</key>
+      <integer>-13</integer>
+      <key>three</key>
+      <integer>-60</integer>
+      <key>two</key>
+      <integer>-60</integer>
+      <key>zero</key>
+      <integer>-10</integer>
+    </dict>
     <key>dotlessi</key>
     <dict>
       <key>AE</key>
@@ -2859,38 +2895,113 @@
     </dict>
     <key>eight</key>
     <dict>
-      <key>AE</key>
-      <integer>-24</integer>
-      <key>Aogonek</key>
-      <integer>-25</integer>
-      <key>Scedilla</key>
-      <integer>-17</integer>
-      <key>Scommaaccent</key>
-      <integer>-17</integer>
-      <key>Tcommaaccent</key>
-      <integer>-44</integer>
+      <key>B</key>
+      <integer>12</integer>
+      <key>Eth</key>
+      <integer>11</integer>
+      <key>F</key>
+      <integer>12</integer>
+      <key>H</key>
+      <integer>12</integer>
+      <key>I</key>
+      <integer>12</integer>
+      <key>J</key>
+      <integer>11</integer>
+      <key>K</key>
+      <integer>12</integer>
+      <key>Lslash</key>
+      <integer>10</integer>
+      <key>M</key>
+      <integer>12</integer>
+      <key>OE</key>
+      <integer>12</integer>
+      <key>Oslash</key>
+      <integer>12</integer>
+      <key>P</key>
+      <integer>12</integer>
+      <key>Q</key>
+      <integer>12</integer>
+      <key>Thorn</key>
+      <integer>12</integer>
       <key>V</key>
-      <integer>-37</integer>
+      <integer>-8</integer>
       <key>X</key>
-      <integer>-16</integer>
+      <integer>10</integer>
       <key>comma</key>
-      <integer>-12</integer>
-      <key>ellipsis</key>
-      <integer>-12</integer>
+      <integer>-10</integer>
+      <key>degree</key>
+      <integer>-62</integer>
+      <key>eight</key>
+      <integer>12</integer>
+      <key>endash</key>
+      <integer>-20</integer>
+      <key>germandbls.cap</key>
+      <integer>12</integer>
+      <key>hyphen</key>
+      <integer>-20</integer>
+      <key>parenright</key>
+      <integer>-78</integer>
+      <key>percent</key>
+      <integer>-78</integer>
       <key>period</key>
-      <integer>-12</integer>
-      <key>public.kern2.A</key>
-      <integer>-25</integer>
-      <key>public.kern2.S</key>
-      <integer>-17</integer>
+      <integer>-10</integer>
+      <key>public.kern2.C</key>
+      <integer>12</integer>
+      <key>public.kern2.D</key>
+      <integer>12</integer>
+      <key>public.kern2.E</key>
+      <integer>12</integer>
+      <key>public.kern2.G</key>
+      <integer>12</integer>
+      <key>public.kern2.L</key>
+      <integer>12</integer>
+      <key>public.kern2.N</key>
+      <integer>12</integer>
+      <key>public.kern2.O</key>
+      <integer>12</integer>
+      <key>public.kern2.R</key>
+      <integer>12</integer>
       <key>public.kern2.T</key>
-      <integer>-44</integer>
+      <integer>-13</integer>
+      <key>public.kern2.U</key>
+      <integer>12</integer>
+      <key>public.kern2.W</key>
+      <integer>12</integer>
       <key>public.kern2.Y</key>
+      <integer>10</integer>
+      <key>public.kern2.Z</key>
+      <integer>11</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>slash</key>
+      <integer>-48</integer>
+      <key>three</key>
+      <integer>-14</integer>
+      <key>zero</key>
+      <integer>12</integer>
+    </dict>
+    <key>endash</key>
+    <dict>
+      <key>eight</key>
       <integer>-16</integer>
-      <key>quotedblbase</key>
+      <key>five</key>
+      <integer>-60</integer>
+      <key>four</key>
       <integer>-12</integer>
-      <key>quotesinglbase</key>
-      <integer>-12</integer>
+      <key>nine</key>
+      <integer>-60</integer>
+      <key>one</key>
+      <integer>-60</integer>
+      <key>seven</key>
+      <integer>-60</integer>
+      <key>six</key>
+      <integer>-17</integer>
+      <key>three</key>
+      <integer>-60</integer>
+      <key>two</key>
+      <integer>-60</integer>
+      <key>zero</key>
+      <integer>-22</integer>
     </dict>
     <key>eth</key>
     <dict>
@@ -3104,45 +3215,177 @@
     </dict>
     <key>five</key>
     <dict>
-      <key>AE</key>
-      <integer>-24</integer>
-      <key>Aogonek</key>
-      <integer>-25</integer>
-      <key>Scedilla</key>
-      <integer>-45</integer>
-      <key>Scommaaccent</key>
-      <integer>-45</integer>
-      <key>Tcommaaccent</key>
-      <integer>-46</integer>
+      <key>B</key>
+      <integer>12</integer>
+      <key>Eth</key>
+      <integer>11</integer>
+      <key>F</key>
+      <integer>12</integer>
+      <key>H</key>
+      <integer>12</integer>
+      <key>I</key>
+      <integer>12</integer>
+      <key>J</key>
+      <integer>11</integer>
+      <key>K</key>
+      <integer>12</integer>
+      <key>Lslash</key>
+      <integer>10</integer>
+      <key>M</key>
+      <integer>12</integer>
+      <key>OE</key>
+      <integer>12</integer>
+      <key>Oslash</key>
+      <integer>12</integer>
+      <key>P</key>
+      <integer>12</integer>
+      <key>Q</key>
+      <integer>12</integer>
+      <key>Thorn</key>
+      <integer>12</integer>
       <key>V</key>
-      <integer>-46</integer>
-      <key>X</key>
-      <integer>-25</integer>
+      <integer>-13</integer>
       <key>comma</key>
-      <integer>-11</integer>
-      <key>ellipsis</key>
-      <integer>-11</integer>
+      <integer>-10</integer>
+      <key>degree</key>
+      <integer>-84</integer>
+      <key>eight</key>
+      <integer>12</integer>
+      <key>endash</key>
+      <integer>-20</integer>
+      <key>five</key>
+      <integer>-14</integer>
+      <key>germandbls.cap</key>
+      <integer>12</integer>
+      <key>hyphen</key>
+      <integer>-20</integer>
+      <key>nine</key>
+      <integer>-14</integer>
+      <key>parenright</key>
+      <integer>-82</integer>
+      <key>percent</key>
+      <integer>-84</integer>
       <key>period</key>
-      <integer>-11</integer>
-      <key>public.kern2.A</key>
-      <integer>-25</integer>
+      <integer>-10</integer>
+      <key>public.kern2.C</key>
+      <integer>12</integer>
+      <key>public.kern2.D</key>
+      <integer>12</integer>
+      <key>public.kern2.E</key>
+      <integer>12</integer>
+      <key>public.kern2.G</key>
+      <integer>12</integer>
+      <key>public.kern2.L</key>
+      <integer>12</integer>
+      <key>public.kern2.N</key>
+      <integer>12</integer>
+      <key>public.kern2.O</key>
+      <integer>12</integer>
+      <key>public.kern2.R</key>
+      <integer>12</integer>
       <key>public.kern2.S</key>
-      <integer>-45</integer>
+      <integer>-9</integer>
       <key>public.kern2.T</key>
-      <integer>-46</integer>
-      <key>public.kern2.W</key>
-      <integer>-24</integer>
-      <key>public.kern2.Y</key>
-      <integer>-25</integer>
-      <key>quotedblbase</key>
-      <integer>-11</integer>
-      <key>quotesinglbase</key>
-      <integer>-11</integer>
+      <integer>-13</integer>
+      <key>public.kern2.U</key>
+      <integer>12</integer>
+      <key>public.kern2.Z</key>
+      <integer>11</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>slash</key>
+      <integer>-49</integer>
+      <key>three</key>
+      <integer>-14</integer>
+      <key>two</key>
+      <integer>-9</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>four</key>
     <dict>
-      <key>Lslash</key>
-      <integer>-23</integer>
+      <key>AE</key>
+      <integer>9</integer>
+      <key>B</key>
+      <integer>12</integer>
+      <key>F</key>
+      <integer>12</integer>
+      <key>H</key>
+      <integer>12</integer>
+      <key>I</key>
+      <integer>12</integer>
+      <key>J</key>
+      <integer>12</integer>
+      <key>K</key>
+      <integer>12</integer>
+      <key>M</key>
+      <integer>12</integer>
+      <key>OE</key>
+      <integer>10</integer>
+      <key>Oslash</key>
+      <integer>10</integer>
+      <key>P</key>
+      <integer>12</integer>
+      <key>Q</key>
+      <integer>10</integer>
+      <key>Thorn</key>
+      <integer>12</integer>
+      <key>X</key>
+      <integer>12</integer>
+      <key>colon</key>
+      <integer>-10</integer>
+      <key>comma</key>
+      <integer>-10</integer>
+      <key>degree</key>
+      <integer>-67</integer>
+      <key>endash</key>
+      <integer>-28</integer>
+      <key>four</key>
+      <integer>-8</integer>
+      <key>germandbls.cap</key>
+      <integer>10</integer>
+      <key>hyphen</key>
+      <integer>-28</integer>
+      <key>nine</key>
+      <integer>-12</integer>
+      <key>percent</key>
+      <integer>-78</integer>
+      <key>period</key>
+      <integer>-10</integer>
+      <key>public.kern2.A</key>
+      <integer>9</integer>
+      <key>public.kern2.C</key>
+      <integer>12</integer>
+      <key>public.kern2.D</key>
+      <integer>12</integer>
+      <key>public.kern2.E</key>
+      <integer>12</integer>
+      <key>public.kern2.G</key>
+      <integer>12</integer>
+      <key>public.kern2.L</key>
+      <integer>12</integer>
+      <key>public.kern2.N</key>
+      <integer>12</integer>
+      <key>public.kern2.O</key>
+      <integer>10</integer>
+      <key>public.kern2.R</key>
+      <integer>12</integer>
+      <key>public.kern2.T</key>
+      <integer>-10</integer>
+      <key>public.kern2.U</key>
+      <integer>12</integer>
+      <key>public.kern2.W</key>
+      <integer>9</integer>
+      <key>public.kern2.Y</key>
+      <integer>12</integer>
+      <key>public.kern2.Z</key>
+      <integer>12</integer>
+      <key>seven</key>
+      <integer>6</integer>
+      <key>six</key>
+      <integer>8</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>germandbls</key>
     <dict>
@@ -3247,10 +3490,14 @@
       <integer>-11</integer>
       <key>dotlessj</key>
       <integer>-51</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>eth</key>
       <integer>-11</integer>
       <key>f</key>
       <integer>-27</integer>
+      <key>five</key>
+      <integer>-10</integer>
       <key>germandbls</key>
       <integer>-11</integer>
       <key>h</key>
@@ -3266,6 +3513,8 @@
       <key>l</key>
       <integer>-13</integer>
       <key>m</key>
+      <integer>-11</integer>
+      <key>nine</key>
       <integer>-11</integer>
       <key>p</key>
       <integer>-11</integer>
@@ -3291,12 +3540,18 @@
       <integer>-58</integer>
       <key>quotesingle</key>
       <integer>-58</integer>
+      <key>six</key>
+      <integer>12</integer>
       <key>thorn</key>
       <integer>-11</integer>
+      <key>three</key>
+      <integer>-10</integer>
       <key>v</key>
       <integer>-33</integer>
       <key>x</key>
       <integer>-15</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>h</key>
     <dict>
@@ -3439,6 +3694,29 @@
       <integer>-61</integer>
       <key>v</key>
       <integer>-17</integer>
+    </dict>
+    <key>hyphen</key>
+    <dict>
+      <key>eight</key>
+      <integer>-16</integer>
+      <key>five</key>
+      <integer>-60</integer>
+      <key>four</key>
+      <integer>-12</integer>
+      <key>nine</key>
+      <integer>-60</integer>
+      <key>one</key>
+      <integer>-60</integer>
+      <key>seven</key>
+      <integer>-60</integer>
+      <key>six</key>
+      <integer>-17</integer>
+      <key>three</key>
+      <integer>-60</integer>
+      <key>two</key>
+      <integer>-60</integer>
+      <key>zero</key>
+      <integer>-22</integer>
     </dict>
     <key>i</key>
     <dict>
@@ -3941,49 +4219,108 @@
     <key>nine</key>
     <dict>
       <key>AE</key>
-      <integer>-46</integer>
-      <key>Aogonek</key>
-      <integer>-46</integer>
-      <key>Ccedilla</key>
-      <integer>-20</integer>
-      <key>Dcroat</key>
-      <integer>-22</integer>
-      <key>Eth</key>
-      <integer>-22</integer>
-      <key>Gcommaaccent</key>
-      <integer>-20</integer>
+      <integer>-13</integer>
+      <key>B</key>
+      <integer>12</integer>
+      <key>F</key>
+      <integer>12</integer>
+      <key>H</key>
+      <integer>12</integer>
+      <key>I</key>
+      <integer>12</integer>
       <key>J</key>
-      <integer>-41</integer>
-      <key>Lslash</key>
-      <integer>-20</integer>
-      <key>Tcommaaccent</key>
-      <integer>-27</integer>
-      <key>V</key>
-      <integer>-14</integer>
-      <key>X</key>
-      <integer>-13</integer>
+      <integer>-9</integer>
+      <key>K</key>
+      <integer>12</integer>
+      <key>M</key>
+      <integer>12</integer>
+      <key>OE</key>
+      <integer>12</integer>
+      <key>Oslash</key>
+      <integer>12</integer>
+      <key>P</key>
+      <integer>12</integer>
+      <key>Q</key>
+      <integer>12</integer>
+      <key>Thorn</key>
+      <integer>12</integer>
+      <key>colon</key>
+      <integer>-84</integer>
       <key>comma</key>
-      <integer>-91</integer>
-      <key>ellipsis</key>
-      <integer>-91</integer>
-      <key>period</key>
-      <integer>-91</integer>
-      <key>public.kern2.A</key>
-      <integer>-46</integer>
-      <key>public.kern2.C</key>
-      <integer>-20</integer>
-      <key>public.kern2.G</key>
-      <integer>-20</integer>
-      <key>public.kern2.T</key>
+      <integer>-84</integer>
+      <key>degree</key>
       <integer>-27</integer>
-      <key>public.kern2.Y</key>
+      <key>endash</key>
+      <integer>-84</integer>
+      <key>five</key>
+      <integer>12</integer>
+      <key>four</key>
       <integer>-13</integer>
-      <key>public.kern2.Z</key>
-      <integer>-27</integer>
-      <key>quotedblbase</key>
-      <integer>-91</integer>
-      <key>quotesinglbase</key>
-      <integer>-91</integer>
+      <key>germandbls.cap</key>
+      <integer>11</integer>
+      <key>hyphen</key>
+      <integer>-84</integer>
+      <key>nine</key>
+      <integer>10</integer>
+      <key>one</key>
+      <integer>10</integer>
+      <key>parenright</key>
+      <integer>-56</integer>
+      <key>percent</key>
+      <integer>-25</integer>
+      <key>period</key>
+      <integer>-84</integer>
+      <key>public.kern2.A</key>
+      <integer>-13</integer>
+      <key>public.kern2.C</key>
+      <integer>8</integer>
+      <key>public.kern2.D</key>
+      <integer>12</integer>
+      <key>public.kern2.E</key>
+      <integer>12</integer>
+      <key>public.kern2.G</key>
+      <integer>9</integer>
+      <key>public.kern2.L</key>
+      <integer>12</integer>
+      <key>public.kern2.N</key>
+      <integer>12</integer>
+      <key>public.kern2.O</key>
+      <integer>12</integer>
+      <key>public.kern2.R</key>
+      <integer>12</integer>
+      <key>public.kern2.S</key>
+      <integer>12</integer>
+      <key>public.kern2.T</key>
+      <integer>-12</integer>
+      <key>public.kern2.U</key>
+      <integer>12</integer>
+      <key>public.kern2.W</key>
+      <integer>12</integer>
+      <key>seven</key>
+      <integer>-13</integer>
+      <key>six</key>
+      <integer>-12</integer>
+      <key>slash</key>
+      <integer>-84</integer>
+      <key>three</key>
+      <integer>-13</integer>
+      <key>zero</key>
+      <integer>12</integer>
+    </dict>
+    <key>numbersign</key>
+    <dict>
+      <key>five</key>
+      <integer>-10</integer>
+      <key>nine</key>
+      <integer>-29</integer>
+      <key>one</key>
+      <integer>-40</integer>
+      <key>seven</key>
+      <integer>-60</integer>
+      <key>three</key>
+      <integer>-60</integer>
+      <key>two</key>
+      <integer>-60</integer>
     </dict>
     <key>oe</key>
     <dict>
@@ -4098,8 +4435,96 @@
     </dict>
     <key>one</key>
     <dict>
-      <key>V</key>
+      <key>AE</key>
+      <integer>8</integer>
+      <key>B</key>
+      <integer>12</integer>
+      <key>Eth</key>
+      <integer>12</integer>
+      <key>F</key>
+      <integer>12</integer>
+      <key>H</key>
+      <integer>12</integer>
+      <key>I</key>
+      <integer>12</integer>
+      <key>J</key>
+      <integer>12</integer>
+      <key>K</key>
+      <integer>12</integer>
+      <key>Lslash</key>
+      <integer>12</integer>
+      <key>M</key>
+      <integer>12</integer>
+      <key>OE</key>
+      <integer>12</integer>
+      <key>Oslash</key>
+      <integer>12</integer>
+      <key>P</key>
+      <integer>12</integer>
+      <key>Q</key>
+      <integer>12</integer>
+      <key>Thorn</key>
+      <integer>12</integer>
+      <key>X</key>
+      <integer>12</integer>
+      <key>colon</key>
       <integer>-10</integer>
+      <key>comma</key>
+      <integer>-10</integer>
+      <key>degree</key>
+      <integer>-25</integer>
+      <key>eight</key>
+      <integer>12</integer>
+      <key>endash</key>
+      <integer>-38</integer>
+      <key>five</key>
+      <integer>12</integer>
+      <key>germandbls.cap</key>
+      <integer>12</integer>
+      <key>hyphen</key>
+      <integer>-38</integer>
+      <key>nine</key>
+      <integer>11</integer>
+      <key>one</key>
+      <integer>12</integer>
+      <key>percent</key>
+      <integer>-26</integer>
+      <key>period</key>
+      <integer>-10</integer>
+      <key>public.kern2.C</key>
+      <integer>12</integer>
+      <key>public.kern2.D</key>
+      <integer>12</integer>
+      <key>public.kern2.E</key>
+      <integer>12</integer>
+      <key>public.kern2.G</key>
+      <integer>12</integer>
+      <key>public.kern2.L</key>
+      <integer>12</integer>
+      <key>public.kern2.N</key>
+      <integer>12</integer>
+      <key>public.kern2.O</key>
+      <integer>12</integer>
+      <key>public.kern2.R</key>
+      <integer>12</integer>
+      <key>public.kern2.S</key>
+      <integer>12</integer>
+      <key>public.kern2.U</key>
+      <integer>12</integer>
+      <key>public.kern2.W</key>
+      <integer>12</integer>
+      <key>public.kern2.Y</key>
+      <integer>12</integer>
+      <key>public.kern2.Z</key>
+      <integer>12</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>slash</key>
+      <integer>-10</integer>
+      <key>two</key>
+      <integer>12</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>oslash</key>
     <dict>
@@ -4295,6 +4720,48 @@
       <key>x</key>
       <integer>-17</integer>
     </dict>
+    <key>parenleft</key>
+    <dict>
+      <key>eight</key>
+      <integer>-60</integer>
+      <key>five</key>
+      <integer>9</integer>
+      <key>four</key>
+      <integer>-60</integer>
+      <key>nine</key>
+      <integer>-52</integer>
+      <key>one</key>
+      <integer>-54</integer>
+      <key>seven</key>
+      <integer>21</integer>
+      <key>six</key>
+      <integer>-53</integer>
+      <key>three</key>
+      <integer>17</integer>
+      <key>two</key>
+      <integer>18</integer>
+      <key>zero</key>
+      <integer>-55</integer>
+    </dict>
+    <key>period</key>
+    <dict>
+      <key>eight</key>
+      <integer>-10</integer>
+      <key>five</key>
+      <integer>-10</integer>
+      <key>four</key>
+      <integer>-30</integer>
+      <key>nine</key>
+      <integer>-10</integer>
+      <key>one</key>
+      <integer>-10</integer>
+      <key>six</key>
+      <integer>-10</integer>
+      <key>three</key>
+      <integer>-8</integer>
+      <key>zero</key>
+      <integer>-10</integer>
+    </dict>
     <key>public.kern1.A</key>
     <dict>
       <key>Ccedilla</key>
@@ -4335,14 +4802,12 @@
       <integer>-27</integer>
       <key>dotlessj</key>
       <integer>-55</integer>
-      <key>eight</key>
-      <integer>-25</integer>
       <key>eth</key>
       <integer>-30</integer>
       <key>f</key>
       <integer>-40</integer>
       <key>four</key>
-      <integer>-37</integer>
+      <integer>-10</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -4364,11 +4829,9 @@
       <key>m</key>
       <integer>-27</integer>
       <key>nine</key>
-      <integer>-43</integer>
+      <integer>-13</integer>
       <key>oe</key>
       <integer>-30</integer>
-      <key>one</key>
-      <integer>-38</integer>
       <key>oslash</key>
       <integer>-28</integer>
       <key>p</key>
@@ -4425,16 +4888,18 @@
       <integer>-72</integer>
       <key>quotesingle</key>
       <integer>-72</integer>
-      <key>six</key>
-      <integer>-14</integer>
+      <key>seven</key>
+      <integer>12</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-52</integer>
       <key>x</key>
       <integer>19</integer>
-      <key>zero</key>
-      <integer>-30</integer>
     </dict>
     <key>public.kern1.C</key>
     <dict>
@@ -4464,12 +4929,16 @@
       <integer>-27</integer>
       <key>dotlessj</key>
       <integer>-56</integer>
+      <key>eight</key>
+      <integer>10</integer>
       <key>ellipsis</key>
       <integer>-63</integer>
       <key>f</key>
       <integer>-45</integer>
       <key>five</key>
-      <integer>-46</integer>
+      <integer>-14</integer>
+      <key>four</key>
+      <integer>15</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -4491,11 +4960,11 @@
       <key>m</key>
       <integer>-27</integer>
       <key>nine</key>
-      <integer>-46</integer>
+      <integer>-14</integer>
       <key>oe</key>
       <integer>-7</integer>
       <key>one</key>
-      <integer>-41</integer>
+      <integer>-9</integer>
       <key>oslash</key>
       <integer>-7</integer>
       <key>p</key>
@@ -4547,13 +5016,15 @@
       <key>quotesingle</key>
       <integer>-71</integer>
       <key>seven</key>
-      <integer>-37</integer>
+      <integer>-8</integer>
+      <key>six</key>
+      <integer>9</integer>
       <key>thorn</key>
       <integer>-27</integer>
       <key>three</key>
-      <integer>-46</integer>
+      <integer>-14</integer>
       <key>two</key>
-      <integer>-40</integer>
+      <integer>-12</integer>
       <key>v</key>
       <integer>-50</integer>
       <key>x</key>
@@ -4579,22 +5050,20 @@
       <integer>-42</integer>
       <key>dotlessj</key>
       <integer>-48</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>ellipsis</key>
       <integer>-42</integer>
       <key>f</key>
       <integer>-20</integer>
-      <key>five</key>
-      <integer>-24</integer>
+      <key>four</key>
+      <integer>15</integer>
       <key>hbar</key>
       <integer>-20</integer>
       <key>j</key>
       <integer>-45</integer>
       <key>lslash</key>
       <integer>14</integer>
-      <key>nine</key>
-      <integer>-39</integer>
-      <key>one</key>
-      <integer>-28</integer>
       <key>period</key>
       <integer>-42</integer>
       <key>public.kern2.A</key>
@@ -4637,14 +5106,14 @@
       <integer>-42</integer>
       <key>quotesingle</key>
       <integer>-65</integer>
-      <key>seven</key>
-      <integer>-29</integer>
+      <key>six</key>
+      <integer>12</integer>
       <key>three</key>
-      <integer>-46</integer>
-      <key>two</key>
-      <integer>-36</integer>
+      <integer>-9</integer>
       <key>v</key>
       <integer>-22</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>public.kern1.E</key>
     <dict>
@@ -4685,13 +5154,13 @@
       <key>dotlessj</key>
       <integer>-56</integer>
       <key>eight</key>
-      <integer>-38</integer>
+      <integer>-10</integer>
       <key>eth</key>
       <integer>-48</integer>
       <key>f</key>
       <integer>-49</integer>
       <key>four</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -4713,11 +5182,11 @@
       <key>m</key>
       <integer>-27</integer>
       <key>nine</key>
-      <integer>-43</integer>
+      <integer>-13</integer>
       <key>oe</key>
       <integer>-47</integer>
       <key>one</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>oslash</key>
       <integer>-45</integer>
       <key>p</key>
@@ -4776,16 +5245,20 @@
       <integer>-61</integer>
       <key>quotesingle</key>
       <integer>-61</integer>
+      <key>seven</key>
+      <integer>12</integer>
       <key>six</key>
-      <integer>-12</integer>
+      <integer>-9</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-52</integer>
       <key>x</key>
       <integer>19</integer>
-      <key>zero</key>
-      <integer>-41</integer>
     </dict>
     <key>public.kern1.G</key>
     <dict>
@@ -4801,8 +5274,12 @@
       <integer>-13</integer>
       <key>dotlessj</key>
       <integer>-43</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>f</key>
       <integer>-23</integer>
+      <key>four</key>
+      <integer>15</integer>
       <key>germandbls</key>
       <integer>-13</integer>
       <key>h</key>
@@ -4821,10 +5298,6 @@
       <integer>6</integer>
       <key>m</key>
       <integer>-13</integer>
-      <key>nine</key>
-      <integer>-41</integer>
-      <key>one</key>
-      <integer>-29</integer>
       <key>p</key>
       <integer>-13</integer>
       <key>parenright</key>
@@ -4861,12 +5334,22 @@
       <integer>-72</integer>
       <key>quotesingle</key>
       <integer>-72</integer>
+      <key>seven</key>
+      <integer>12</integer>
+      <key>six</key>
+      <integer>12</integer>
       <key>thorn</key>
       <integer>-13</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-38</integer>
       <key>x</key>
       <integer>19</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>public.kern1.L</key>
     <dict>
@@ -4907,13 +5390,13 @@
       <key>dotlessj</key>
       <integer>-56</integer>
       <key>eight</key>
-      <integer>-38</integer>
+      <integer>-13</integer>
       <key>eth</key>
       <integer>-51</integer>
       <key>f</key>
       <integer>-49</integer>
       <key>four</key>
-      <integer>-46</integer>
+      <integer>-14</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -4935,11 +5418,11 @@
       <key>m</key>
       <integer>-27</integer>
       <key>nine</key>
-      <integer>-43</integer>
+      <integer>-13</integer>
       <key>oe</key>
       <integer>-51</integer>
       <key>one</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>oslash</key>
       <integer>-48</integer>
       <key>p</key>
@@ -4998,16 +5481,22 @@
       <integer>-72</integer>
       <key>quotesingle</key>
       <integer>-72</integer>
+      <key>seven</key>
+      <integer>12</integer>
       <key>six</key>
       <integer>-12</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-52</integer>
       <key>x</key>
       <integer>19</integer>
       <key>zero</key>
-      <integer>-42</integer>
+      <integer>-10</integer>
     </dict>
     <key>public.kern1.N</key>
     <dict>
@@ -5019,18 +5508,24 @@
       <integer>-21</integer>
       <key>dotlessj</key>
       <integer>-59</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>eth</key>
       <integer>-16</integer>
       <key>f</key>
       <integer>-19</integer>
       <key>five</key>
-      <integer>-12</integer>
+      <integer>12</integer>
       <key>hbar</key>
       <integer>-19</integer>
       <key>j</key>
       <integer>-57</integer>
       <key>lslash</key>
       <integer>-15</integer>
+      <key>nine</key>
+      <integer>10</integer>
+      <key>one</key>
+      <integer>12</integer>
       <key>public.kern2.a</key>
       <integer>-16</integer>
       <key>public.kern2.c</key>
@@ -5049,8 +5544,14 @@
       <integer>-13</integer>
       <key>q</key>
       <integer>-16</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-21</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>public.kern1.O</key>
     <dict>
@@ -5072,18 +5573,26 @@
       <integer>-18</integer>
       <key>dotlessj</key>
       <integer>-54</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>ellipsis</key>
       <integer>-16</integer>
       <key>eth</key>
       <integer>-12</integer>
       <key>f</key>
       <integer>-15</integer>
+      <key>five</key>
+      <integer>12</integer>
       <key>hbar</key>
       <integer>-17</integer>
       <key>j</key>
       <integer>-50</integer>
       <key>lslash</key>
       <integer>-9</integer>
+      <key>nine</key>
+      <integer>12</integer>
+      <key>one</key>
+      <integer>12</integer>
       <key>period</key>
       <integer>-16</integer>
       <key>public.kern2.A</key>
@@ -5116,12 +5625,14 @@
       <integer>-16</integer>
       <key>quotesinglbase</key>
       <integer>-16</integer>
-      <key>seven</key>
-      <integer>-29</integer>
+      <key>six</key>
+      <integer>12</integer>
       <key>three</key>
-      <integer>-43</integer>
+      <integer>-11</integer>
       <key>v</key>
       <integer>-8</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>public.kern1.R</key>
     <dict>
@@ -5162,13 +5673,13 @@
       <key>dotlessj</key>
       <integer>-56</integer>
       <key>eight</key>
-      <integer>-38</integer>
+      <integer>-12</integer>
       <key>eth</key>
       <integer>-50</integer>
       <key>f</key>
       <integer>-46</integer>
       <key>four</key>
-      <integer>-46</integer>
+      <integer>-14</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -5189,12 +5700,8 @@
       <integer>-50</integer>
       <key>m</key>
       <integer>-27</integer>
-      <key>nine</key>
-      <integer>-33</integer>
       <key>oe</key>
       <integer>-50</integer>
-      <key>one</key>
-      <integer>-38</integer>
       <key>oslash</key>
       <integer>-48</integer>
       <key>p</key>
@@ -5253,16 +5760,20 @@
       <integer>-36</integer>
       <key>quotesingle</key>
       <integer>-36</integer>
+      <key>seven</key>
+      <integer>12</integer>
       <key>six</key>
-      <integer>-12</integer>
+      <integer>-11</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-47</integer>
       <key>x</key>
       <integer>19</integer>
-      <key>zero</key>
-      <integer>-37</integer>
     </dict>
     <key>public.kern1.S</key>
     <dict>
@@ -5284,20 +5795,18 @@
       <integer>-17</integer>
       <key>dotlessj</key>
       <integer>-45</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>f</key>
       <integer>-16</integer>
-      <key>five</key>
-      <integer>-38</integer>
+      <key>four</key>
+      <integer>14</integer>
       <key>hbar</key>
       <integer>-15</integer>
       <key>j</key>
       <integer>-42</integer>
       <key>lslash</key>
       <integer>14</integer>
-      <key>nine</key>
-      <integer>-43</integer>
-      <key>one</key>
-      <integer>-26</integer>
       <key>public.kern2.A</key>
       <integer>-17</integer>
       <key>public.kern2.S</key>
@@ -5328,14 +5837,12 @@
       <integer>-69</integer>
       <key>quotesingle</key>
       <integer>-69</integer>
-      <key>seven</key>
-      <integer>-18</integer>
-      <key>three</key>
-      <integer>-44</integer>
-      <key>two</key>
-      <integer>-20</integer>
+      <key>six</key>
+      <integer>12</integer>
       <key>v</key>
       <integer>-23</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>public.kern1.T</key>
     <dict>
@@ -5380,7 +5887,7 @@
       <key>dotlessj</key>
       <integer>-59</integer>
       <key>eight</key>
-      <integer>-41</integer>
+      <integer>-13</integer>
       <key>ellipsis</key>
       <integer>-66</integer>
       <key>eth</key>
@@ -5388,7 +5895,7 @@
       <key>f</key>
       <integer>-56</integer>
       <key>four</key>
-      <integer>-44</integer>
+      <integer>-14</integer>
       <key>germandbls</key>
       <integer>-59</integer>
       <key>h</key>
@@ -5410,11 +5917,11 @@
       <key>m</key>
       <integer>-59</integer>
       <key>nine</key>
-      <integer>-27</integer>
+      <integer>-12</integer>
       <key>oe</key>
       <integer>-55</integer>
       <key>one</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>oslash</key>
       <integer>-55</integer>
       <key>p</key>
@@ -5477,18 +5984,22 @@
       <integer>-66</integer>
       <key>quotesingle</key>
       <integer>-21</integer>
+      <key>seven</key>
+      <integer>13</integer>
       <key>six</key>
-      <integer>-42</integer>
+      <integer>-13</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
       <key>two</key>
-      <integer>-18</integer>
+      <integer>-11</integer>
       <key>v</key>
       <integer>-54</integer>
       <key>x</key>
       <integer>-52</integer>
       <key>zero</key>
-      <integer>-44</integer>
+      <integer>-10</integer>
     </dict>
     <key>public.kern1.U</key>
     <dict>
@@ -5500,18 +6011,24 @@
       <integer>-21</integer>
       <key>dotlessj</key>
       <integer>-59</integer>
+      <key>eight</key>
+      <integer>12</integer>
       <key>eth</key>
       <integer>-16</integer>
       <key>f</key>
       <integer>-19</integer>
       <key>five</key>
-      <integer>-12</integer>
+      <integer>12</integer>
       <key>hbar</key>
       <integer>-19</integer>
       <key>j</key>
       <integer>-57</integer>
       <key>lslash</key>
       <integer>-15</integer>
+      <key>nine</key>
+      <integer>10</integer>
+      <key>one</key>
+      <integer>12</integer>
       <key>public.kern2.a</key>
       <integer>-16</integer>
       <key>public.kern2.c</key>
@@ -5530,8 +6047,14 @@
       <integer>-13</integer>
       <key>q</key>
       <integer>-16</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-21</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>public.kern1.W</key>
     <dict>
@@ -5571,16 +6094,16 @@
       <integer>-36</integer>
       <key>dotlessj</key>
       <integer>-59</integer>
-      <key>eight</key>
-      <integer>-21</integer>
       <key>ellipsis</key>
       <integer>-70</integer>
       <key>eth</key>
       <integer>-46</integer>
       <key>f</key>
       <integer>-26</integer>
+      <key>five</key>
+      <integer>12</integer>
       <key>four</key>
-      <integer>-38</integer>
+      <integer>-8</integer>
       <key>germandbls</key>
       <integer>-36</integer>
       <key>h</key>
@@ -5601,6 +6124,8 @@
       <integer>-40</integer>
       <key>m</key>
       <integer>-36</integer>
+      <key>nine</key>
+      <integer>12</integer>
       <key>oe</key>
       <integer>-37</integer>
       <key>oslash</key>
@@ -5655,16 +6180,18 @@
       <integer>-70</integer>
       <key>quotesinglbase</key>
       <integer>-70</integer>
-      <key>six</key>
-      <integer>-33</integer>
+      <key>seven</key>
+      <integer>13</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
       <key>v</key>
       <integer>-19</integer>
       <key>x</key>
       <integer>-26</integer>
       <key>zero</key>
-      <integer>-15</integer>
+      <integer>12</integer>
     </dict>
     <key>public.kern1.Y</key>
     <dict>
@@ -5733,15 +6260,17 @@
       <key>dotlessj</key>
       <integer>-59</integer>
       <key>eight</key>
-      <integer>-37</integer>
+      <integer>-8</integer>
       <key>ellipsis</key>
       <integer>-110</integer>
       <key>eth</key>
       <integer>-55</integer>
       <key>f</key>
       <integer>-53</integer>
+      <key>five</key>
+      <integer>10</integer>
       <key>four</key>
-      <integer>-46</integer>
+      <integer>-13</integer>
       <key>germandbls</key>
       <integer>-54</integer>
       <key>h</key>
@@ -5762,12 +6291,8 @@
       <integer>-54</integer>
       <key>m</key>
       <integer>-54</integer>
-      <key>nine</key>
-      <integer>-14</integer>
       <key>oe</key>
       <integer>-55</integer>
-      <key>one</key>
-      <integer>-32</integer>
       <key>oslash</key>
       <integer>-55</integer>
       <key>p</key>
@@ -5830,16 +6355,18 @@
       <integer>-110</integer>
       <key>quotesinglbase</key>
       <integer>-110</integer>
+      <key>seven</key>
+      <integer>13</integer>
       <key>six</key>
-      <integer>-46</integer>
+      <integer>-13</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
       <key>v</key>
       <integer>-49</integer>
       <key>x</key>
       <integer>-47</integer>
-      <key>zero</key>
-      <integer>-30</integer>
     </dict>
     <key>public.kern1.Z</key>
     <dict>
@@ -5880,13 +6407,13 @@
       <key>dotlessj</key>
       <integer>-56</integer>
       <key>eight</key>
-      <integer>-38</integer>
+      <integer>-13</integer>
       <key>eth</key>
       <integer>-51</integer>
       <key>f</key>
       <integer>-49</integer>
       <key>four</key>
-      <integer>-46</integer>
+      <integer>-14</integer>
       <key>germandbls</key>
       <integer>-27</integer>
       <key>h</key>
@@ -5908,11 +6435,11 @@
       <key>m</key>
       <integer>-27</integer>
       <key>nine</key>
-      <integer>-39</integer>
+      <integer>-12</integer>
       <key>oe</key>
       <integer>-51</integer>
       <key>one</key>
-      <integer>-42</integer>
+      <integer>-11</integer>
       <key>oslash</key>
       <integer>-48</integer>
       <key>p</key>
@@ -5971,16 +6498,22 @@
       <integer>-39</integer>
       <key>quotesingle</key>
       <integer>-39</integer>
+      <key>seven</key>
+      <integer>12</integer>
       <key>six</key>
       <integer>-12</integer>
       <key>thorn</key>
       <integer>-27</integer>
+      <key>three</key>
+      <integer>9</integer>
+      <key>two</key>
+      <integer>10</integer>
       <key>v</key>
       <integer>-52</integer>
       <key>x</key>
       <integer>19</integer>
       <key>zero</key>
-      <integer>-42</integer>
+      <integer>-9</integer>
     </dict>
     <key>public.kern1.a</key>
     <dict>
@@ -7321,79 +7854,196 @@
       <key>v</key>
       <integer>-17</integer>
     </dict>
+    <key>rupee</key>
+    <dict>
+      <key>eight</key>
+      <integer>-49</integer>
+      <key>four</key>
+      <integer>-60</integer>
+      <key>nine</key>
+      <integer>9</integer>
+      <key>one</key>
+      <integer>15</integer>
+      <key>seven</key>
+      <integer>11</integer>
+      <key>six</key>
+      <integer>-46</integer>
+      <key>three</key>
+      <integer>8</integer>
+      <key>two</key>
+      <integer>10</integer>
+    </dict>
     <key>seven</key>
     <dict>
       <key>AE</key>
-      <integer>-46</integer>
-      <key>Aogonek</key>
-      <integer>-46</integer>
-      <key>Ccedilla</key>
-      <integer>-41</integer>
-      <key>Dcroat</key>
-      <integer>-33</integer>
-      <key>Eth</key>
-      <integer>-33</integer>
-      <key>Gcommaaccent</key>
-      <integer>-41</integer>
+      <integer>-12</integer>
       <key>J</key>
-      <integer>-46</integer>
-      <key>Lslash</key>
-      <integer>-32</integer>
-      <key>OE</key>
-      <integer>-25</integer>
-      <key>Oslash</key>
-      <integer>-25</integer>
-      <key>Q</key>
-      <integer>-25</integer>
-      <key>Uogonek</key>
-      <integer>-29</integer>
+      <integer>-8</integer>
+      <key>V</key>
+      <integer>23</integer>
+      <key>X</key>
+      <integer>23</integer>
+      <key>colon</key>
+      <integer>-84</integer>
       <key>comma</key>
-      <integer>-110</integer>
-      <key>ellipsis</key>
-      <integer>-110</integer>
+      <integer>-84</integer>
+      <key>eight</key>
+      <integer>-8</integer>
+      <key>endash</key>
+      <integer>-84</integer>
+      <key>five</key>
+      <integer>12</integer>
+      <key>four</key>
+      <integer>-13</integer>
+      <key>hyphen</key>
+      <integer>-84</integer>
+      <key>parenright</key>
+      <integer>27</integer>
       <key>period</key>
-      <integer>-110</integer>
+      <integer>-84</integer>
       <key>public.kern2.A</key>
-      <integer>-46</integer>
-      <key>public.kern2.C</key>
-      <integer>-41</integer>
-      <key>public.kern2.G</key>
-      <integer>-41</integer>
-      <key>public.kern2.O</key>
-      <integer>-25</integer>
-      <key>public.kern2.U</key>
-      <integer>-29</integer>
-      <key>quotedblbase</key>
-      <integer>-110</integer>
-      <key>quotesinglbase</key>
-      <integer>-110</integer>
+      <integer>-12</integer>
+      <key>public.kern2.S</key>
+      <integer>12</integer>
+      <key>public.kern2.T</key>
+      <integer>23</integer>
+      <key>public.kern2.W</key>
+      <integer>23</integer>
+      <key>public.kern2.Y</key>
+      <integer>23</integer>
+      <key>public.kern2.Z</key>
+      <integer>23</integer>
+      <key>seven</key>
+      <integer>10</integer>
+      <key>six</key>
+      <integer>-13</integer>
+      <key>slash</key>
+      <integer>-84</integer>
+      <key>three</key>
+      <integer>6</integer>
+      <key>zero</key>
+      <integer>9</integer>
     </dict>
     <key>six</key>
     <dict>
-      <key>AE</key>
-      <integer>-12</integer>
-      <key>Aogonek</key>
-      <integer>-14</integer>
-      <key>Scedilla</key>
-      <integer>-43</integer>
-      <key>Scommaaccent</key>
-      <integer>-43</integer>
-      <key>Tcommaaccent</key>
-      <integer>-44</integer>
+      <key>B</key>
+      <integer>10</integer>
+      <key>Eth</key>
+      <integer>10</integer>
+      <key>F</key>
+      <integer>10</integer>
+      <key>H</key>
+      <integer>10</integer>
+      <key>I</key>
+      <integer>10</integer>
+      <key>J</key>
+      <integer>12</integer>
+      <key>K</key>
+      <integer>10</integer>
+      <key>M</key>
+      <integer>10</integer>
+      <key>OE</key>
+      <integer>12</integer>
+      <key>Oslash</key>
+      <integer>12</integer>
+      <key>P</key>
+      <integer>10</integer>
+      <key>Q</key>
+      <integer>12</integer>
+      <key>Thorn</key>
+      <integer>10</integer>
       <key>V</key>
-      <integer>-44</integer>
-      <key>X</key>
+      <integer>-13</integer>
+      <key>colon</key>
+      <integer>-10</integer>
+      <key>comma</key>
+      <integer>-10</integer>
+      <key>degree</key>
+      <integer>-84</integer>
+      <key>eight</key>
+      <integer>10</integer>
+      <key>endash</key>
+      <integer>-21</integer>
+      <key>five</key>
+      <integer>-13</integer>
+      <key>germandbls.cap</key>
+      <integer>10</integer>
+      <key>hyphen</key>
+      <integer>-21</integer>
+      <key>nine</key>
       <integer>-14</integer>
-      <key>public.kern2.A</key>
-      <integer>-14</integer>
+      <key>parenright</key>
+      <integer>-56</integer>
+      <key>percent</key>
+      <integer>-84</integer>
+      <key>period</key>
+      <integer>-10</integer>
+      <key>public.kern2.C</key>
+      <integer>12</integer>
+      <key>public.kern2.D</key>
+      <integer>10</integer>
+      <key>public.kern2.E</key>
+      <integer>10</integer>
+      <key>public.kern2.G</key>
+      <integer>12</integer>
+      <key>public.kern2.L</key>
+      <integer>10</integer>
+      <key>public.kern2.N</key>
+      <integer>10</integer>
+      <key>public.kern2.O</key>
+      <integer>12</integer>
+      <key>public.kern2.R</key>
+      <integer>10</integer>
       <key>public.kern2.S</key>
-      <integer>-43</integer>
+      <integer>-8</integer>
       <key>public.kern2.T</key>
-      <integer>-44</integer>
-      <key>public.kern2.W</key>
+      <integer>-13</integer>
+      <key>public.kern2.U</key>
+      <integer>12</integer>
+      <key>public.kern2.Z</key>
+      <integer>12</integer>
+      <key>six</key>
+      <integer>10</integer>
+      <key>slash</key>
+      <integer>-33</integer>
+      <key>three</key>
+      <integer>-12</integer>
+      <key>zero</key>
+      <integer>12</integer>
+    </dict>
+    <key>slash</key>
+    <dict>
+      <key>eight</key>
+      <integer>-60</integer>
+      <key>four</key>
+      <integer>-60</integer>
+      <key>nine</key>
       <integer>-25</integer>
-      <key>public.kern2.Y</key>
-      <integer>-14</integer>
+      <key>one</key>
+      <integer>-26</integer>
+      <key>seven</key>
+      <integer>14</integer>
+      <key>six</key>
+      <integer>-60</integer>
+      <key>three</key>
+      <integer>10</integer>
+      <key>two</key>
+      <integer>-22</integer>
+      <key>zero</key>
+      <integer>-29</integer>
+    </dict>
+    <key>sterling</key>
+    <dict>
+      <key>eight</key>
+      <integer>-58</integer>
+      <key>five</key>
+      <integer>-12</integer>
+      <key>four</key>
+      <integer>-54</integer>
+      <key>six</key>
+      <integer>-58</integer>
+      <key>zero</key>
+      <integer>-8</integer>
     </dict>
     <key>t</key>
     <dict>
@@ -7647,65 +8297,185 @@
     </dict>
     <key>three</key>
     <dict>
-      <key>AE</key>
-      <integer>-24</integer>
-      <key>Aogonek</key>
-      <integer>-25</integer>
-      <key>Scedilla</key>
-      <integer>-45</integer>
-      <key>Scommaaccent</key>
-      <integer>-45</integer>
-      <key>Tcommaaccent</key>
-      <integer>-46</integer>
+      <key>B</key>
+      <integer>12</integer>
+      <key>Eth</key>
+      <integer>11</integer>
+      <key>F</key>
+      <integer>12</integer>
+      <key>H</key>
+      <integer>12</integer>
+      <key>I</key>
+      <integer>12</integer>
+      <key>J</key>
+      <integer>11</integer>
+      <key>K</key>
+      <integer>12</integer>
+      <key>Lslash</key>
+      <integer>10</integer>
+      <key>M</key>
+      <integer>12</integer>
+      <key>OE</key>
+      <integer>12</integer>
+      <key>Oslash</key>
+      <integer>12</integer>
+      <key>P</key>
+      <integer>12</integer>
+      <key>Q</key>
+      <integer>12</integer>
+      <key>Thorn</key>
+      <integer>12</integer>
       <key>V</key>
-      <integer>-46</integer>
-      <key>X</key>
-      <integer>-25</integer>
+      <integer>-13</integer>
       <key>comma</key>
-      <integer>-11</integer>
-      <key>ellipsis</key>
-      <integer>-11</integer>
+      <integer>-10</integer>
+      <key>degree</key>
+      <integer>-84</integer>
+      <key>eight</key>
+      <integer>12</integer>
+      <key>endash</key>
+      <integer>-20</integer>
+      <key>five</key>
+      <integer>-14</integer>
+      <key>germandbls.cap</key>
+      <integer>12</integer>
+      <key>hyphen</key>
+      <integer>-20</integer>
+      <key>nine</key>
+      <integer>-14</integer>
+      <key>parenright</key>
+      <integer>-84</integer>
+      <key>percent</key>
+      <integer>-84</integer>
       <key>period</key>
-      <integer>-11</integer>
-      <key>public.kern2.A</key>
-      <integer>-25</integer>
+      <integer>-10</integer>
+      <key>public.kern2.C</key>
+      <integer>12</integer>
+      <key>public.kern2.D</key>
+      <integer>12</integer>
+      <key>public.kern2.E</key>
+      <integer>12</integer>
+      <key>public.kern2.G</key>
+      <integer>12</integer>
+      <key>public.kern2.L</key>
+      <integer>12</integer>
+      <key>public.kern2.N</key>
+      <integer>12</integer>
+      <key>public.kern2.O</key>
+      <integer>12</integer>
+      <key>public.kern2.R</key>
+      <integer>12</integer>
       <key>public.kern2.S</key>
-      <integer>-45</integer>
+      <integer>-9</integer>
       <key>public.kern2.T</key>
-      <integer>-46</integer>
-      <key>public.kern2.W</key>
-      <integer>-24</integer>
-      <key>public.kern2.Y</key>
-      <integer>-25</integer>
-      <key>quotedblbase</key>
-      <integer>-11</integer>
-      <key>quotesinglbase</key>
-      <integer>-11</integer>
+      <integer>-13</integer>
+      <key>public.kern2.U</key>
+      <integer>12</integer>
+      <key>public.kern2.Z</key>
+      <integer>10</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>slash</key>
+      <integer>-49</integer>
+      <key>three</key>
+      <integer>-14</integer>
+      <key>two</key>
+      <integer>-9</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>two</key>
     <dict>
-      <key>Ccedilla</key>
-      <integer>-18</integer>
-      <key>Dcroat</key>
-      <integer>-18</integer>
+      <key>AE</key>
+      <integer>9</integer>
+      <key>B</key>
+      <integer>12</integer>
       <key>Eth</key>
-      <integer>-18</integer>
-      <key>Gcommaaccent</key>
-      <integer>-18</integer>
-      <key>J</key>
-      <integer>-19</integer>
+      <integer>10</integer>
+      <key>F</key>
+      <integer>12</integer>
+      <key>H</key>
+      <integer>12</integer>
+      <key>I</key>
+      <integer>12</integer>
+      <key>K</key>
+      <integer>12</integer>
       <key>Lslash</key>
-      <integer>-15</integer>
-      <key>Tcommaaccent</key>
-      <integer>-16</integer>
-      <key>V</key>
-      <integer>-13</integer>
+      <integer>12</integer>
+      <key>M</key>
+      <integer>12</integer>
+      <key>OE</key>
+      <integer>12</integer>
+      <key>Oslash</key>
+      <integer>12</integer>
+      <key>P</key>
+      <integer>12</integer>
+      <key>Q</key>
+      <integer>12</integer>
+      <key>Thorn</key>
+      <integer>12</integer>
+      <key>X</key>
+      <integer>12</integer>
+      <key>colon</key>
+      <integer>-8</integer>
+      <key>comma</key>
+      <integer>-8</integer>
+      <key>degree</key>
+      <integer>-26</integer>
+      <key>endash</key>
+      <integer>-84</integer>
+      <key>five</key>
+      <integer>12</integer>
+      <key>four</key>
+      <integer>-12</integer>
+      <key>germandbls.cap</key>
+      <integer>12</integer>
+      <key>hyphen</key>
+      <integer>-84</integer>
+      <key>nine</key>
+      <integer>12</integer>
+      <key>one</key>
+      <integer>7</integer>
+      <key>parenright</key>
+      <integer>13</integer>
+      <key>percent</key>
+      <integer>-24</integer>
+      <key>period</key>
+      <integer>-8</integer>
+      <key>public.kern2.A</key>
+      <integer>9</integer>
       <key>public.kern2.C</key>
-      <integer>-18</integer>
+      <integer>12</integer>
+      <key>public.kern2.D</key>
+      <integer>12</integer>
+      <key>public.kern2.E</key>
+      <integer>12</integer>
       <key>public.kern2.G</key>
-      <integer>-18</integer>
+      <integer>12</integer>
+      <key>public.kern2.L</key>
+      <integer>12</integer>
+      <key>public.kern2.N</key>
+      <integer>12</integer>
+      <key>public.kern2.O</key>
+      <integer>12</integer>
+      <key>public.kern2.R</key>
+      <integer>12</integer>
+      <key>public.kern2.S</key>
+      <integer>12</integer>
       <key>public.kern2.T</key>
-      <integer>-16</integer>
+      <integer>-11</integer>
+      <key>public.kern2.U</key>
+      <integer>12</integer>
+      <key>public.kern2.W</key>
+      <integer>12</integer>
+      <key>public.kern2.Y</key>
+      <integer>12</integer>
+      <key>public.kern2.Z</key>
+      <integer>9</integer>
+      <key>six</key>
+      <integer>-9</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
     <key>v</key>
     <dict>
@@ -7937,36 +8707,125 @@
       <key>x</key>
       <integer>22</integer>
     </dict>
+    <key>yen</key>
+    <dict>
+      <key>eight</key>
+      <integer>10</integer>
+      <key>four</key>
+      <integer>14</integer>
+      <key>nine</key>
+      <integer>-19</integer>
+      <key>one</key>
+      <integer>-30</integer>
+      <key>seven</key>
+      <integer>12</integer>
+      <key>six</key>
+      <integer>9</integer>
+      <key>three</key>
+      <integer>8</integer>
+      <key>two</key>
+      <integer>-40</integer>
+    </dict>
     <key>zero</key>
     <dict>
       <key>AE</key>
-      <integer>-29</integer>
-      <key>Aogonek</key>
-      <integer>-30</integer>
-      <key>Tcommaaccent</key>
-      <integer>-44</integer>
-      <key>V</key>
-      <integer>-30</integer>
+      <integer>9</integer>
+      <key>B</key>
+      <integer>12</integer>
+      <key>Eth</key>
+      <integer>12</integer>
+      <key>F</key>
+      <integer>12</integer>
+      <key>H</key>
+      <integer>12</integer>
+      <key>I</key>
+      <integer>12</integer>
+      <key>J</key>
+      <integer>12</integer>
+      <key>K</key>
+      <integer>12</integer>
+      <key>Lslash</key>
+      <integer>12</integer>
+      <key>M</key>
+      <integer>12</integer>
+      <key>OE</key>
+      <integer>12</integer>
+      <key>Oslash</key>
+      <integer>12</integer>
+      <key>P</key>
+      <integer>12</integer>
+      <key>Q</key>
+      <integer>12</integer>
+      <key>Thorn</key>
+      <integer>12</integer>
       <key>X</key>
-      <integer>-15</integer>
+      <integer>12</integer>
+      <key>colon</key>
+      <integer>-10</integer>
       <key>comma</key>
-      <integer>-16</integer>
-      <key>ellipsis</key>
-      <integer>-16</integer>
+      <integer>-10</integer>
+      <key>degree</key>
+      <integer>-29</integer>
+      <key>eight</key>
+      <integer>12</integer>
+      <key>endash</key>
+      <integer>-26</integer>
+      <key>five</key>
+      <integer>12</integer>
+      <key>four</key>
+      <integer>6</integer>
+      <key>germandbls.cap</key>
+      <integer>12</integer>
+      <key>hyphen</key>
+      <integer>-26</integer>
+      <key>nine</key>
+      <integer>12</integer>
+      <key>one</key>
+      <integer>12</integer>
+      <key>parenright</key>
+      <integer>-60</integer>
+      <key>percent</key>
+      <integer>-27</integer>
       <key>period</key>
-      <integer>-16</integer>
-      <key>public.kern2.A</key>
-      <integer>-30</integer>
+      <integer>-10</integer>
+      <key>public.kern2.C</key>
+      <integer>12</integer>
+      <key>public.kern2.D</key>
+      <integer>12</integer>
+      <key>public.kern2.E</key>
+      <integer>12</integer>
+      <key>public.kern2.G</key>
+      <integer>12</integer>
+      <key>public.kern2.L</key>
+      <integer>12</integer>
+      <key>public.kern2.N</key>
+      <integer>12</integer>
+      <key>public.kern2.O</key>
+      <integer>12</integer>
+      <key>public.kern2.R</key>
+      <integer>12</integer>
+      <key>public.kern2.S</key>
+      <integer>12</integer>
       <key>public.kern2.T</key>
-      <integer>-44</integer>
+      <integer>-10</integer>
+      <key>public.kern2.U</key>
+      <integer>12</integer>
+      <key>public.kern2.W</key>
+      <integer>12</integer>
       <key>public.kern2.Y</key>
-      <integer>-15</integer>
+      <integer>12</integer>
       <key>public.kern2.Z</key>
-      <integer>-24</integer>
-      <key>quotedblbase</key>
-      <integer>-16</integer>
-      <key>quotesinglbase</key>
-      <integer>-16</integer>
+      <integer>12</integer>
+      <key>six</key>
+      <integer>12</integer>
+      <key>slash</key>
+      <integer>-35</integer>
+      <key>three</key>
+      <integer>-10</integer>
+      <key>two</key>
+      <integer>9</integer>
+      <key>zero</key>
+      <integer>12</integer>
     </dict>
   </dict>
 </plist>
