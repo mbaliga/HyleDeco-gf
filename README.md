@@ -27,7 +27,7 @@ The UFO in `sources/` is the working source.
 
 ## Changelog
 
-**Version 3.000.** Redrawn from clean outlines. New lowercase, accents, spacing and kerning. Regular only; the earlier slanted Italic is withdrawn.
+**Version 3.001.** Redrawn from clean outlines. New lowercase, accents, spacing and kerning. Regular only; the earlier slanted Italic is withdrawn.
 
 ## License
 
