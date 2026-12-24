@@ -237,6 +237,8 @@
       <string>ncommaaccent</string>
       <string>Ncaron</string>
       <string>ncaron</string>
+      <string>Omacron</string>
+      <string>omacron</string>
       <string>Ohungarumlaut</string>
       <string>ohungarumlaut</string>
       <string>OE</string>
@@ -476,6 +478,8 @@
       <key>Ograve</key>
       <string>base</string>
       <key>Ohungarumlaut</key>
+      <string>base</string>
+      <key>Omacron</key>
       <string>base</string>
       <key>Oslash</key>
       <string>base</string>
@@ -836,6 +840,8 @@
       <key>ograve</key>
       <string>base</string>
       <key>ohungarumlaut</key>
+      <string>base</string>
+      <key>omacron</key>
       <string>base</string>
       <key>one</key>
       <string>base</string>

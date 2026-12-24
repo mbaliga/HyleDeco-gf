@@ -72,6 +72,7 @@
       <string>Otilde</string>
       <string>Odieresis</string>
       <string>Ohungarumlaut</string>
+      <string>Omacron</string>
     </array>
     <key>public.kern1.R</key>
     <array>
@@ -184,6 +185,7 @@
       <string>ocircumflex</string>
       <string>otilde</string>
       <string>odieresis</string>
+      <string>omacron</string>
       <string>ohungarumlaut</string>
     </array>
     <key>public.kern1.r</key>
@@ -309,6 +311,7 @@
       <string>Otilde</string>
       <string>Odieresis</string>
       <string>Ohungarumlaut</string>
+      <string>Omacron</string>
     </array>
     <key>public.kern2.R</key>
     <array>
@@ -426,6 +429,7 @@
       <string>ocircumflex</string>
       <string>otilde</string>
       <string>odieresis</string>
+      <string>omacron</string>
       <string>ohungarumlaut</string>
     </array>
     <key>public.kern2.r</key>

@@ -5,10 +5,10 @@
   <anchor x="0" y="844" name="top"/>
   <outline>
     <contour>
-      <point x="-31" y="760" type="line"/>
-      <point x="31" y="760" type="line"/>
-      <point x="22" y="804" type="line"/>
-      <point x="-22" y="804" type="line"/>
+      <point x="-43" y="756" type="line"/>
+      <point x="43" y="756" type="line"/>
+      <point x="31" y="826" type="line"/>
+      <point x="-31" y="826" type="line"/>
     </contour>
   </outline>
 </glyph>
