@@ -27,6 +27,8 @@ The UFO in `sources/` is the working source.
 
 ## Changelog
 
+**Version 3.007.** The euro, pound, dollar and rupee signs return to the designer's own drawing, a little lower than the figures. Single and double quotes keep different tails, the upper dot of the colon and semicolon stands on its head, and the inverted exclamation mark sits at cap height. Cleaner corners in €, ß and Ą.
+
 **Version 3.006.** Larger full stop, comma, quotes and dots. The euro, pound, dollar and rupee signs stand at the height of the figures. Smoother joins in C, G, 6, 9 and the question mark. W at the full stroke weight. Slanting pairs such as AV and LT kerned closer, and accents kept clear of their neighbours. Overlapping strokes share their corner points, so no short steps are left.
 
 **Version 3.005.** A comma below for Romanian and Latvian, in place of the cedilla. Œ in one piece. Cleaner corner on ẞ.
