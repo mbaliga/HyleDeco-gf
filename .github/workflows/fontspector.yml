@@ -1,0 +1,60 @@
+name: Check the font
+
+# Runs fontspector's whole Google Fonts profile on the built font, including the checks that need a
+# network connection. It only reads the repository: it posts nothing and publishes nothing.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'fonts/**'
+      - 'OFL.txt'
+      - '.github/workflows/fontspector.yml'
+  pull_request:
+    paths:
+      - 'fonts/**'
+      - 'OFL.txt'
+      - '.github/workflows/fontspector.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fontspector:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install fontspector
+        run: cargo install fontspector --version 1.9.3 --locked
+
+      - name: Check the font
+        run: |
+          mkdir -p check/ofl/hyledeco
+          cp fonts/ttf/*.ttf OFL.txt check/ofl/hyledeco/
+          cd check
+          fontspector --version
+          fontspector --profile googlefonts -l skip --full-lists --succinct --timeout 60 \
+            --json report.json --ghmarkdown report.md ofl/hyledeco/*
+
+      - name: Results
+        if: always()
+        run: |
+          cd check
+          echo "Totals"
+          jq -r '[.. | objects | select(has("check_id") and has("worst_status")) | .worst_status] | group_by(.) | map("\(.[0]): \(length)") | .[]' report.json
+          echo
+          echo "Checks that need a network connection"
+          jq -r '.. | objects | select(has("check_id") and has("worst_status"))
+            | select(.check_id | test("^(fontdata_namecheck|googlefonts/(version_bump|vertical_metrics|vertical_metrics_regressions|cjk_vertical_metrics))$"))
+            | "\(.check_id): \(.worst_status) \([.subresults[]? | "[\(.severity)] \(.message // "")"] | join(" "))"' report.json
+          echo
+          echo "Everything that isn't a pass or a skip"
+          jq -r '.. | objects | select(has("check_id") and has("worst_status"))
+            | select(.worst_status | IN("PASS","SKIP") | not)
+            | "\(.worst_status) \(.check_id): \([.subresults[]? | .message // ""] | join(" ") | .[0:400])"' report.json
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
